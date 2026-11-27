@@ -1,7 +1,79 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27T19:18:28.109211Z",
+  "updated_at": "2026-11-27T23:48:05.280806Z",
   "items": {
+    "solotodo:11:356012": {
+      "provider": "solotodo",
+      "product_id": "356012",
+      "store_id": "11",
+      "store_name": "Paris",
+      "title": "Samsung Galaxy Buds3 FE - Black (SM-R420NZKALTA / SM-R420NZKACHO)",
+      "last_notified_price_clp": 89990,
+      "lowest_seen_price_clp": 89990,
+      "last_notified_at": "2026-11-27T23:47:53.517214Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://www.paris.cl/audifonos-bluetooth-galaxy-buds-3-fe-negro-311896999.html"
+    },
+    "solotodo:11:369273": {
+      "provider": "solotodo",
+      "product_id": "369273",
+      "store_id": "11",
+      "store_name": "Paris",
+      "title": "Xiaomi Redmi Buds 8 Lite - Black (M2539E1)",
+      "last_notified_price_clp": 20990,
+      "lowest_seen_price_clp": 20990,
+      "last_notified_at": "2026-11-27T23:47:55.280493Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://www.paris.cl/audifonos-bluetooth-redmi-buds-8-lite-negro-378622999.html"
+    },
+    "solotodo:1217:369273": {
+      "provider": "solotodo",
+      "product_id": "369273",
+      "store_id": "1217",
+      "store_name": "Globalbox",
+      "title": "Xiaomi Redmi Buds 8 Lite - Black (M2539E1)",
+      "last_notified_price_clp": 21190,
+      "lowest_seen_price_clp": 21190,
+      "last_notified_at": "2026-11-27T23:47:59.780222Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://globalbox.cl/producto/audifonos-xiaomi-redmi-buds-8-lite-anc-bluetooth-negro/"
+    },
+    "solotodo:12:211136": {
+      "provider": "solotodo",
+      "product_id": "211136",
+      "store_id": "12",
+      "store_name": "PC Factory",
+      "title": "Sony WH-CH720N - Black (WH-CH720N/BZUC)",
+      "last_notified_price_clp": 62990,
+      "lowest_seen_price_clp": 62990,
+      "last_notified_at": "2026-11-27T23:48:05.280406Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://www.pcfactory.cl/producto/51616-sony-audifonos-inalambricos-wh-ch720-noise-cancelling-negro"
+    },
+    "solotodo:12:369273": {
+      "provider": "solotodo",
+      "product_id": "369273",
+      "store_id": "12",
+      "store_name": "PC Factory",
+      "title": "Xiaomi Redmi Buds 8 Lite - Black (M2539E1)",
+      "last_notified_price_clp": 21990,
+      "lowest_seen_price_clp": 21990,
+      "last_notified_at": "2026-11-27T23:48:04.389853Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://www.pcfactory.cl/producto/55474-xiaomi-audifonos-redmi-buds-8-lite-negro"
+    },
+    "solotodo:12:369276": {
+      "provider": "solotodo",
+      "product_id": "369276",
+      "store_id": "12",
+      "store_name": "PC Factory",
+      "title": "Xiaomi Redmi Buds 8 Lite - Blue (M2539E1)",
+      "last_notified_price_clp": 21990,
+      "lowest_seen_price_clp": 21990,
+      "last_notified_at": "2026-11-27T23:48:04.784275Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://www.pcfactory.cl/producto/57646-xiaomi-audifonos-redmi-buds-8-lite-azul"
+    },
     "solotodo:18:211136": {
       "provider": "solotodo",
       "product_id": "211136",
@@ -11,7 +83,7 @@
       "last_notified_price_clp": 54990,
       "lowest_seen_price_clp": 54990,
       "last_notified_at": "2026-11-27T19:12:07.236355Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://simple.ripley.cl/audifonos-inalambricos-con-cancelacion-de-ruido-wh-ch720-negro-2000397160149p"
     },
     "solotodo:18:240311": {
@@ -23,7 +95,7 @@
       "last_notified_price_clp": 99990,
       "lowest_seen_price_clp": 99990,
       "last_notified_at": "2026-11-27T19:12:05.222572Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://simple.ripley.cl/audifonos-sony-ult-wear-900n-bluetooth-2000401234910p"
     },
     "solotodo:18:241362": {
@@ -35,7 +107,7 @@
       "last_notified_price_clp": 99990,
       "lowest_seen_price_clp": 99990,
       "last_notified_at": "2026-11-27T19:12:05.718835Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://simple.ripley.cl/audifonos-sony-ult-wear-900n-bluetooth-2000401234934p"
     },
     "solotodo:18:241469": {
@@ -74,6 +146,18 @@
       "last_seen_at": "2026-11-27T19:03:11.760624Z",
       "url": "https://simple.ripley.cl/apple-airpods-4-2000403715370p"
     },
+    "solotodo:18:273242": {
+      "provider": "solotodo",
+      "product_id": "273242",
+      "store_id": "18",
+      "store_name": "Ripley",
+      "title": "Sony WH-CH720N - Pink (WH-CH720N/PZUC)",
+      "last_notified_price_clp": 54990,
+      "lowest_seen_price_clp": 54990,
+      "last_notified_at": "2026-11-27T23:47:55.784563Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://simple.ripley.cl/audifonos-sony-on-ear-wh-ch720-bluetooth-2000405888423p"
+    },
     "solotodo:18:356012": {
       "provider": "solotodo",
       "product_id": "356012",
@@ -83,7 +167,7 @@
       "last_notified_price_clp": 99990,
       "lowest_seen_price_clp": 99990,
       "last_notified_at": "2026-11-27T19:12:04.717406Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://simple.ripley.cl/audifonos-samsung-in-ear-galaxy-buds3-fe-bluetooth-2000408327578p"
     },
     "solotodo:18:382087": {
@@ -131,7 +215,7 @@
       "last_notified_price_clp": 44990,
       "lowest_seen_price_clp": 44990,
       "last_notified_at": "2026-11-27T19:18:20.592128Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://dust2.gg/products/audifonos-sony-gamer-inzone-h3-mdr-g300"
     },
     "solotodo:1911:203146": {
@@ -143,7 +227,7 @@
       "last_notified_price_clp": 25990,
       "lowest_seen_price_clp": 25990,
       "last_notified_at": "2026-11-27T19:18:21.592047Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://dust2.gg/products/audifonos-inalambricos-sony-wh-ch520-azul"
     },
     "solotodo:1911:203147": {
@@ -155,7 +239,7 @@
       "last_notified_price_clp": 28990,
       "lowest_seen_price_clp": 28990,
       "last_notified_at": "2026-11-27T19:18:21.085108Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://dust2.gg/products/audifonos-inalambricos-sony-wh-ch520-negro"
     },
     "solotodo:1911:236119": {
@@ -167,7 +251,7 @@
       "last_notified_price_clp": 92990,
       "lowest_seen_price_clp": 92990,
       "last_notified_at": "2026-11-27T19:18:19.089781Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://dust2.gg/products/audifonos-sony-gamer-inalambricos-inzone-h5-wh-g500-wh"
     },
     "solotodo:1911:273207": {
@@ -182,6 +266,18 @@
       "last_seen_at": "2026-11-27T19:18:28.108823Z",
       "url": "https://dust2.gg/products/audifonos-inalambricos-sony-wh-ch520-rosado"
     },
+    "solotodo:1911:273242": {
+      "provider": "solotodo",
+      "product_id": "273242",
+      "store_id": "1911",
+      "store_name": "Dust2",
+      "title": "Sony WH-CH720N - Pink (WH-CH720N/PZUC)",
+      "last_notified_price_clp": 60990,
+      "lowest_seen_price_clp": 60990,
+      "last_notified_at": "2026-11-27T23:47:56.283880Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://dust2.gg/products/audifonos-inalambricos-sony-wh-ch720n-rosado"
+    },
     "solotodo:1911:273461": {
       "provider": "solotodo",
       "product_id": "273461",
@@ -191,7 +287,7 @@
       "last_notified_price_clp": 55990,
       "lowest_seen_price_clp": 55990,
       "last_notified_at": "2026-11-27T19:18:20.094046Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://dust2.gg/products/audifonos-inalambricos-sony-wf-c710n-blanco-anc"
     },
     "solotodo:1911:353496": {
@@ -203,8 +299,56 @@
       "last_notified_price_clp": 72990,
       "lowest_seen_price_clp": 72990,
       "last_notified_at": "2026-11-27T19:18:19.594023Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://dust2.gg/products/audifonos-sony-gamer-inzone-e9-ier-g900-wh"
+    },
+    "solotodo:266:369273": {
+      "provider": "solotodo",
+      "product_id": "369273",
+      "store_id": "266",
+      "store_name": "NotebookStore",
+      "title": "Xiaomi Redmi Buds 8 Lite - Black (M2539E1)",
+      "last_notified_price_clp": 28004,
+      "lowest_seen_price_clp": 28004,
+      "last_notified_at": "2026-11-27T23:48:03.276804Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://notebookstore.cl/audifonos-xiaomi-redmi-buds-8-lite-anc-bluetooth-54-negro"
+    },
+    "solotodo:2768:369273": {
+      "provider": "solotodo",
+      "product_id": "369273",
+      "store_id": "2768",
+      "store_name": "Sandos",
+      "title": "Xiaomi Redmi Buds 8 Lite - Black (M2539E1)",
+      "last_notified_price_clp": 23300,
+      "lowest_seen_price_clp": 23300,
+      "last_notified_at": "2026-11-27T23:47:59.280226Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://sandos.cl/p/xiaomi-headphones-redmi-buds-8-lite-black-p39713"
+    },
+    "solotodo:3165:369273": {
+      "provider": "solotodo",
+      "product_id": "369273",
+      "store_id": "3165",
+      "store_name": "Tecnomas.cl",
+      "title": "Xiaomi Redmi Buds 8 Lite - Black (M2539E1)",
+      "last_notified_price_clp": 25990,
+      "lowest_seen_price_clp": 25990,
+      "last_notified_at": "2026-11-27T23:48:02.780402Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://tecnomas.cl/producto/xiaomi-headphones-redmi-buds-8-lite-black"
+    },
+    "solotodo:3263:369273": {
+      "provider": "solotodo",
+      "product_id": "369273",
+      "store_id": "3263",
+      "store_name": "Notebooksya!",
+      "title": "Xiaomi Redmi Buds 8 Lite - Black (M2539E1)",
+      "last_notified_price_clp": 24475,
+      "lowest_seen_price_clp": 24475,
+      "last_notified_at": "2026-11-27T23:48:02.281579Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://notebooksya.cl/producto/xiaomi-13/"
     },
     "solotodo:43:222518": {
       "provider": "solotodo",
@@ -215,7 +359,7 @@
       "last_notified_price_clp": 53991,
       "lowest_seen_price_clp": 53991,
       "last_notified_at": "2026-11-27T19:12:03.723809Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.lider.cl/ip/Aud-fonos-In-Ear-SM-R400NZAALTA-Bluetooth-v5-2-Gray/00880609522159"
     },
     "solotodo:43:240311": {
@@ -224,10 +368,10 @@
       "store_id": "43",
       "store_name": "Lider",
       "title": "Sony WH-ULT900N Ult Wear - Black (WH-ULT900N/B)",
-      "last_notified_price_clp": 99990,
-      "lowest_seen_price_clp": 99990,
-      "last_notified_at": "2026-11-27T19:18:17.088752Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_notified_price_clp": 89990,
+      "lowest_seen_price_clp": 89990,
+      "last_notified_at": "2026-11-27T23:47:54.414271Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.lider.cl/ip/Aud-fonos-Headphones-Sony-WHULT900N-B-Noise-Cancelling-Bluetooth-Negro/00002724292868"
     },
     "solotodo:43:241362": {
@@ -236,10 +380,10 @@
       "store_id": "43",
       "store_name": "Lider",
       "title": "Sony WH-ULT900N Ult Wear - White (WH-ULT900N/W)",
-      "last_notified_price_clp": 99990,
-      "lowest_seen_price_clp": 99990,
-      "last_notified_at": "2026-11-27T19:18:17.589458Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_notified_price_clp": 89990,
+      "lowest_seen_price_clp": 89990,
+      "last_notified_at": "2026-11-27T23:47:54.777244Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.lider.cl/ip/Aud-fonos-Headphones-Sony-WHULT900N-W-Noise-Cancelling-Bluetooth-Blanco/00002724292944"
     },
     "solotodo:5144:255488": {
@@ -251,7 +395,7 @@
       "last_notified_price_clp": 79980,
       "lowest_seen_price_clp": 79980,
       "last_notified_at": "2026-11-27T19:18:27.597580Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://myshop.cl/producto/xiaomi-buds-5-ceramic-white-p44525"
     },
     "solotodo:5144:382500": {
@@ -263,7 +407,7 @@
       "last_notified_price_clp": 68980,
       "lowest_seen_price_clp": 68980,
       "last_notified_at": "2026-11-27T19:18:27.094160Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://myshop.cl/producto/redmi-buds-8-pro-obsidian-black-p44527"
     },
     "solotodo:5177:153086": {
@@ -275,7 +419,7 @@
       "last_notified_price_clp": 48990,
       "lowest_seen_price_clp": 48990,
       "last_notified_at": "2026-11-27T19:18:24.619493Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://progaming.cl/products/audifonos-gamer-sony-inzone-h3-cableados-blanco"
     },
     "solotodo:5177:203146": {
@@ -287,7 +431,7 @@
       "last_notified_price_clp": 24990,
       "lowest_seen_price_clp": 24990,
       "last_notified_at": "2026-11-27T19:18:25.090735Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://progaming.cl/products/audifonos-inalambricos-sony-wh-ch520-azul"
     },
     "solotodo:5177:236119": {
@@ -299,7 +443,7 @@
       "last_notified_price_clp": 91990,
       "lowest_seen_price_clp": 91990,
       "last_notified_at": "2026-11-27T19:18:23.607061Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://progaming.cl/products/audifonos-sony-gamer-inalambricos-inzone-h5-wh-g500-wh"
     },
     "solotodo:5177:273207": {
@@ -314,6 +458,18 @@
       "last_seen_at": "2026-11-27T19:18:28.108823Z",
       "url": "https://progaming.cl/products/audifonos-inalambricos-sony-wh-ch520-rosado"
     },
+    "solotodo:5177:273242": {
+      "provider": "solotodo",
+      "product_id": "273242",
+      "store_id": "5177",
+      "store_name": "Progaming",
+      "title": "Sony WH-CH720N - Pink (WH-CH720N/PZUC)",
+      "last_notified_price_clp": 59990,
+      "lowest_seen_price_clp": 59990,
+      "last_notified_at": "2026-11-27T23:47:56.780772Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://progaming.cl/products/audifonos-inalambricos-sony-wh-ch720n-rosado"
+    },
     "solotodo:5177:273461": {
       "provider": "solotodo",
       "product_id": "273461",
@@ -323,7 +479,7 @@
       "last_notified_price_clp": 51990,
       "lowest_seen_price_clp": 51990,
       "last_notified_at": "2026-11-27T19:18:23.090949Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://progaming.cl/products/audifonos-inalambricos-sony-wf-c710n-blanco-anc"
     },
     "solotodo:5177:353496": {
@@ -335,7 +491,7 @@
       "last_notified_price_clp": 72990,
       "lowest_seen_price_clp": 72990,
       "last_notified_at": "2026-11-27T19:18:24.091085Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://progaming.cl/products/audifonos-sony-gamer-inzone-e9-ier-g900-wh"
     },
     "solotodo:5903:369273": {
@@ -347,8 +503,20 @@
       "last_notified_price_clp": 22180,
       "lowest_seen_price_clp": 22180,
       "last_notified_at": "2026-11-27T19:18:26.596489Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.ctman.cl/products/xiaomi-headphones-redmi-buds-8-lite-black"
+    },
+    "solotodo:6398:278854": {
+      "provider": "solotodo",
+      "product_id": "278854",
+      "store_id": "6398",
+      "store_name": "Eylstore",
+      "title": "Samsung Galaxy Buds Core - Black (SM-R410NZKALTA / SM-R410NZKACHO)",
+      "last_notified_price_clp": 45990,
+      "lowest_seen_price_clp": 45990,
+      "last_notified_at": "2026-11-27T23:47:58.791285Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://www.eylstore.cl/producto/audifonos-samsung-galaxy-buds-core-bluetooth-negro-S54cU"
     },
     "solotodo:8147:243604": {
       "provider": "solotodo",
@@ -371,7 +539,7 @@
       "last_notified_price_clp": 74990,
       "lowest_seen_price_clp": 74990,
       "last_notified_at": "2026-11-27T19:18:22.590430Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/151118144/xiaomi-buds-5-negro-grafito/151118145"
     },
     "solotodo:8147:278854": {
@@ -383,7 +551,7 @@
       "last_notified_price_clp": 29990,
       "lowest_seen_price_clp": 29990,
       "last_notified_at": "2026-11-27T19:03:06.768391Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/153190411/galaxy-buds-core-negro/153190412"
     },
     "solotodo:8147:278855": {
@@ -395,7 +563,7 @@
       "last_notified_price_clp": 32990,
       "lowest_seen_price_clp": 32990,
       "last_notified_at": "2026-11-27T19:18:26.093053Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/153190407/galaxy-buds-core-blanco/153190408"
     },
     "solotodo:8147:280135": {
@@ -419,7 +587,7 @@
       "last_notified_price_clp": 89990,
       "lowest_seen_price_clp": 89990,
       "last_notified_at": "2026-11-27T19:03:10.756992Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/153190405/galaxy-buds3-fe-negro/153190406"
     },
     "solotodo:8147:369273": {
@@ -431,7 +599,7 @@
       "last_notified_price_clp": 23990,
       "lowest_seen_price_clp": 23990,
       "last_notified_at": "2026-11-27T19:03:08.744893Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/151912749/audifonos-redmi-buds-8-lite-negro/151912750"
     },
     "solotodo:8147:369276": {
@@ -443,7 +611,7 @@
       "last_notified_price_clp": 23990,
       "lowest_seen_price_clp": 23990,
       "last_notified_at": "2026-11-27T19:18:16.289153Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/151910533/audifonos-redmi-buds-8-lite-azul/151910534"
     },
     "solotodo:8147:369277": {
@@ -455,7 +623,7 @@
       "last_notified_price_clp": 24990,
       "lowest_seen_price_clp": 24990,
       "last_notified_at": "2026-11-27T19:18:16.590825Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/151912292/audifonos-redmi-buds-8-lite-blanco/151912293"
     },
     "solotodo:8147:391832": {
@@ -491,7 +659,7 @@
       "last_notified_price_clp": 36990,
       "lowest_seen_price_clp": 36990,
       "last_notified_at": "2026-11-27T19:12:09.249169Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.paris.cl/samsung-galaxy-buds-core-negro-MK8JPPC1ZZ.html"
     },
     "solotodo:8148:278855": {
@@ -503,7 +671,7 @@
       "last_notified_price_clp": 36990,
       "lowest_seen_price_clp": 36990,
       "last_notified_at": "2026-11-27T19:12:09.746172Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.paris.cl/galaxy-buds-core-blanco-MKXXUEOE0A.html"
     },
     "solotodo:8148:356012": {
@@ -515,7 +683,7 @@
       "last_notified_price_clp": 89990,
       "lowest_seen_price_clp": 89990,
       "last_notified_at": "2026-11-27T19:03:11.258461Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.paris.cl/samsung-galaxy-buds3-fe-negro-MKKOLQEOPN.html"
     },
     "solotodo:8148:382502": {
@@ -563,8 +731,68 @@
       "last_notified_price_clp": 29490,
       "lowest_seen_price_clp": 29490,
       "last_notified_at": "2026-11-27T19:18:28.108802Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://simple.ripley.cl/MPM10001843713"
+    },
+    "solotodo:8510:253826": {
+      "provider": "solotodo",
+      "product_id": "253826",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Sony WF-C510 True Wireless - Yellow (WF-C510/YZ UC)",
+      "last_notified_price_clp": 29490,
+      "lowest_seen_price_clp": 29490,
+      "last_notified_at": "2026-11-27T23:47:58.282496Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://simple.ripley.cl/MPM10001843714"
+    },
+    "solotodo:8510:253827": {
+      "provider": "solotodo",
+      "product_id": "253827",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Sony WF-C510 True Wireless - Blue (WF-C510/LZ UC)",
+      "last_notified_price_clp": 29490,
+      "lowest_seen_price_clp": 29490,
+      "last_notified_at": "2026-11-27T23:47:57.778253Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://simple.ripley.cl/MPM10001843710"
+    },
+    "solotodo:8510:253935": {
+      "provider": "solotodo",
+      "product_id": "253935",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Sony WF-C510 True Wireless - White (WF-C510/WZ UC)",
+      "last_notified_price_clp": 29490,
+      "lowest_seen_price_clp": 29490,
+      "last_notified_at": "2026-11-27T23:47:57.282769Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://simple.ripley.cl/MPM10001843709"
+    },
+    "solotodo:8510:273242": {
+      "provider": "solotodo",
+      "product_id": "273242",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Sony WH-CH720N - Pink (WH-CH720N/PZUC)",
+      "last_notified_price_clp": 57990,
+      "lowest_seen_price_clp": 57990,
+      "last_notified_at": "2026-11-27T23:48:03.783536Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://simple.ripley.cl/MPM10002709964"
+    },
+    "solotodo:8510:354868": {
+      "provider": "solotodo",
+      "product_id": "354868",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Sony Linkbuds Open - White (WF-L910WZ)",
+      "last_notified_price_clp": 95490,
+      "lowest_seen_price_clp": 95490,
+      "last_notified_at": "2026-11-27T23:48:00.279241Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://simple.ripley.cl/MPM10001945882"
     },
     "solotodo:8510:356012": {
       "provider": "solotodo",
@@ -575,8 +803,44 @@
       "last_notified_price_clp": 99490,
       "lowest_seen_price_clp": 99490,
       "last_notified_at": "2026-11-27T19:12:04.228240Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://simple.ripley.cl/MPM10003311983"
+    },
+    "solotodo:8510:414775": {
+      "provider": "solotodo",
+      "product_id": "414775",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Sony WH-CH730N - Crema (WHCH730N/C UC)",
+      "last_notified_price_clp": 76490,
+      "lowest_seen_price_clp": 76490,
+      "last_notified_at": "2026-11-27T23:48:01.279810Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://simple.ripley.cl/MPM10003720593"
+    },
+    "solotodo:8510:414776": {
+      "provider": "solotodo",
+      "product_id": "414776",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Sony WH-CH730N - Blanco (WHCH730N/W UC)",
+      "last_notified_price_clp": 76490,
+      "lowest_seen_price_clp": 76490,
+      "last_notified_at": "2026-11-27T23:48:01.780829Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://simple.ripley.cl/MPM10003720595"
+    },
+    "solotodo:8510:416464": {
+      "provider": "solotodo",
+      "product_id": "416464",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Sony WH-CH730N - Azul (WHCH730N/L UC)",
+      "last_notified_price_clp": 76490,
+      "lowest_seen_price_clp": 76490,
+      "last_notified_at": "2026-11-27T23:48:00.778229Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://simple.ripley.cl/MPM10003720594"
     },
     "solotodo:9:153086": {
       "provider": "solotodo",
@@ -587,7 +851,7 @@
       "last_notified_price_clp": 54990,
       "lowest_seen_price_clp": 54990,
       "last_notified_at": "2026-11-27T19:12:07.733243Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/80801277/audifonos-over-ear-inzone-h3-mdr-g300-negro-sony/80801277"
     },
     "solotodo:9:227592": {
@@ -599,7 +863,7 @@
       "last_notified_price_clp": 99990,
       "lowest_seen_price_clp": 99990,
       "last_notified_at": "2026-11-27T19:12:06.222595Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/prod113243942/Audifonos-Bluetooth-Huawei-Inalambrico-Freeclip/17001308"
     },
     "solotodo:9:262120": {
@@ -611,7 +875,7 @@
       "last_notified_price_clp": 99990,
       "lowest_seen_price_clp": 99990,
       "last_notified_at": "2026-11-27T19:12:06.731146Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/prod113243942/Audifonos-Bluetooth-Huawei-Inalambrico-Freeclip/17350012"
     },
     "solotodo:9:262122": {
@@ -623,8 +887,20 @@
       "last_notified_price_clp": 39990,
       "lowest_seen_price_clp": 39990,
       "last_notified_at": "2026-11-27T19:18:18.588076Z",
-      "last_seen_at": "2026-11-27T19:18:28.108823Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
       "url": "https://www.falabella.com/falabella-cl/product/prod132363855/Audifonos-Bluetooth-Huawei-Tws-Freebuds-Se-3/17350014"
+    },
+    "solotodo:9:273242": {
+      "provider": "solotodo",
+      "product_id": "273242",
+      "store_id": "9",
+      "store_name": "Falabella",
+      "title": "Sony WH-CH720N - Pink (WH-CH720N/PZUC)",
+      "last_notified_price_clp": 52990,
+      "lowest_seen_price_clp": 52990,
+      "last_notified_at": "2026-11-27T23:47:53.894712Z",
+      "last_seen_at": "2026-11-27T23:48:05.280427Z",
+      "url": "https://www.falabella.com/falabella-cl/product/prod103942535/Audífonos-Bluetooth-Noise-Cancelling-WH-CH720N-Sony/17431422"
     },
     "solotodo:9:277171": {
       "provider": "solotodo",
