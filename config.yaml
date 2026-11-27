@@ -1,6 +1,6 @@
 price_range:
   min_clp: 20000
-  max_clp: 200000
+  max_clp: 100000
 
 include_keywords:
   # Los que ya tenías
