@@ -1,0 +1,132 @@
+name: Monitor de Ofertas de Audífonos
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Ejecutar sin enviar a Telegram ni guardar estado"
+        type: boolean
+        default: false
+      init_state:
+        description: "Inicializar state/seen.json sin enviar alertas"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: audifonos-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      exit_code: ${{ steps.monitor.outputs.exit_code }}
+      state_changed: ${{ steps.monitor.outputs.state_changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+        with:
+          enable-cache: true
+
+      - name: Set up Python
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync --frozen --no-dev
+
+      - name: Run headphone price monitor
+        id: monitor
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_INIT_STATE: ${{ inputs.init_state }}
+        run: |
+          ARGS=("--config" "config.yaml")
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            ARGS+=("--dry-run")
+          elif [ "$INPUT_INIT_STATE" = "true" ]; then
+            ARGS+=("--init-state")
+          fi
+
+          set +e
+          uv run audifonos-monitor "${ARGS[@]}"
+          EXIT_CODE=$?
+          set -e
+
+          echo "exit_code=$EXIT_CODE" >> "$GITHUB_OUTPUT"
+
+          if [ "$INPUT_DRY_RUN" != "true" ] && { [ "$EXIT_CODE" -eq 0 ] || [ "$EXIT_CODE" -eq 2 ]; }; then
+            if ! git diff --quiet -- state/seen.json || [ -n "$(git ls-files --others --exclude-standard state/seen.json)" ]; then
+              echo "state_changed=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "state_changed=false" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "state_changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+          if [ "$EXIT_CODE" -eq 2 ]; then
+            echo "::warning::Monitor finalizó con fallo parcial en un proveedor (revisar logs; se persistirá el estado del proveedor exitoso)."
+          elif [ "$EXIT_CODE" -ne 0 ]; then
+            echo "::error::Monitor falló completamente (exit_code=$EXIT_CODE)."
+          fi
+
+      - name: Upload updated state/seen.json
+        if: ${{ steps.monitor.outputs.state_changed == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: seen-state
+          path: state/seen.json
+          retention-days: 1
+
+      - name: Fail job on fatal monitor error
+        if: ${{ steps.monitor.outputs.exit_code != '0' && steps.monitor.outputs.exit_code != '2' }}
+        env:
+          MONITOR_EXIT_CODE: ${{ steps.monitor.outputs.exit_code }}
+        run: exit "$MONITOR_EXIT_CODE"
+
+  persist-state:
+    needs: monitor
+    if: >-
+      always() &&
+      needs.monitor.outputs.state_changed == 'true' &&
+      (needs.monitor.outputs.exit_code == '0' || needs.monitor.outputs.exit_code == '2')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Download updated state/seen.json
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: seen-state
+          path: state
+
+      - name: Commit and push state/seen.json
+        run: |
+          if git diff --quiet -- state/seen.json && [ -z "$(git ls-files --others --exclude-standard state/seen.json)" ]; then
+            echo "No changes in state/seen.json; skipping commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/seen.json
+          git commit -m "chore(state): update seen headphone offers [skip ci]"
+          git pull --rebase
+          git push

@@ -1,0 +1,15 @@
+[Unit]
+Description=Monitor de ofertas de audífonos (SoloTodo + Knasta)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Ajusta esta ruta al directorio donde clonaste el repositorio
+WorkingDirectory=%h/audifonos-price-tracker
+# Archivo con TELEGRAM_BOT_TOKEN=... y TELEGRAM_CHAT_ID=... (chmod 600)
+EnvironmentFile=%h/.config/audifonos-monitor/env
+ExecStart=%h/.local/bin/uv run audifonos-monitor --config config.yaml
+# Considerar exit code 2 (fallo parcial de 1 proveedor) como ejecución completada
+SuccessExitStatus=0 2
+Nice=10

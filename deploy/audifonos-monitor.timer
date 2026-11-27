@@ -1,0 +1,10 @@
+[Unit]
+Description=Ejecutar monitor de ofertas de audífonos cada 2 horas
+
+[Timer]
+OnCalendar=00/2:00:00
+RandomizedDelaySec=5m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

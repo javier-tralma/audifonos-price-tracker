@@ -1,0 +1,85 @@
+price_range:
+  min_clp: 20000
+  max_clp: 200000
+
+include_keywords:
+  # Los que ya tenías
+  - sony
+  - sennheiser
+  - soundcore
+  - airpods
+  - xiaomi
+  - huawei
+  # Bluetooth / ANC / Ecosistema
+  - bose
+  - jbl
+  - samsung
+  - beats
+  - marshall
+  - edifier
+  - nothing
+  - oneplus
+  - jabra
+  - qcy
+  - anker
+  # Estudio / Hi-Fi (si buscas cableados o perfil audiófilo)
+  - audio-technica
+  - beyerdynamic
+  - akg
+  - shure
+  - fiio
+
+exclude_keywords:
+  - funda
+  - almohadilla
+  - cable auxiliar
+  - cable usb
+  - cable de repuesto
+  - cable adaptador
+  - solo estuche
+  - carcasa
+  - adaptador
+  - repuesto
+  - protector
+  - gomitas
+  - soporte
+  - cargador
+  - solo caja
+  - izquierdo
+  - derecho
+
+exclude_refurbished: true
+only_real_opportunities: true
+
+opportunities:
+  min_discount_pct: 10.0
+  solotodo_min_discount_pct: 0.0
+
+notifications:
+  min_price_drop_pct: 5.0
+  max_per_run: 15
+
+state:
+  path: state/seen.json
+  prune_after_days: 60
+
+http:
+  connect_timeout_seconds: 10.0
+  read_timeout_seconds: 20.0
+  max_retries: 3
+  backoff_base_seconds: 1.5
+  request_delay_seconds: 0.8
+
+providers:
+  solotodo:
+    enabled: true
+    category_id: 50
+    country_id: 1
+    page_size: 20
+    max_pages: 8
+    entities_batch_size: 20
+  knasta:
+    enabled: true
+    base_query: audifonos
+    search_per_keyword: true
+    max_pages: 1
