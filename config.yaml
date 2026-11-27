@@ -3,31 +3,11 @@ price_range:
   max_clp: 100000
 
 include_keywords:
-  # Los que ya tenías
-  - sony
-  - sennheiser
-  - soundcore
   - airpods
   - xiaomi
+  - sony
   - huawei
-  # Bluetooth / ANC / Ecosistema
-  - bose
-  - jbl
   - samsung
-  - beats
-  - marshall
-  - edifier
-  - nothing
-  - oneplus
-  - jabra
-  - qcy
-  - anker
-  # Estudio / Hi-Fi (si buscas cableados o perfil audiófilo)
-  - audio-technica
-  - beyerdynamic
-  - akg
-  - shure
-  - fiio
 
 exclude_keywords:
   - funda
@@ -57,7 +37,7 @@ opportunities:
 
 notifications:
   min_price_drop_pct: 5.0
-  max_per_run: 15
+  max_per_run: 25
 
 state:
   path: state/seen.json
@@ -76,10 +56,10 @@ providers:
     category_id: 50
     country_id: 1
     page_size: 20
-    max_pages: 8
+    max_pages: 15
     entities_batch_size: 20
   knasta:
     enabled: true
     base_query: audifonos
     search_per_keyword: true
-    max_pages: 1
+    max_pages: 4
