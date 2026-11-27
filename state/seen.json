@@ -1,5 +1,186 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "items": {}
+  "updated_at": "2026-11-27T19:03:11.761076Z",
+  "items": {
+    "solotodo:18:241469": {
+      "provider": "solotodo",
+      "product_id": "241469",
+      "store_id": "18",
+      "store_name": "Ripley",
+      "title": "Anker Soundcore Space One - Black (A3035011)",
+      "last_notified_price_clp": 59990,
+      "lowest_seen_price_clp": 59990,
+      "last_notified_at": "2026-11-27T19:03:07.255801Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://simple.ripley.cl/audifonos-soundcore-on-ear-space-one-bluetooth-negro-2000405885118p"
+    },
+    "solotodo:18:242185": {
+      "provider": "solotodo",
+      "product_id": "242185",
+      "store_id": "18",
+      "store_name": "Ripley",
+      "title": "Anker Soundcore Liberty 4 NC - Black (A3947G11)",
+      "last_notified_price_clp": 69990,
+      "lowest_seen_price_clp": 69990,
+      "last_notified_at": "2026-11-27T19:03:08.266353Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://simple.ripley.cl/audifonos-soundcore-true-wireless-liberty-4-nc-bluetooth-negro-2000405885019p"
+    },
+    "solotodo:18:256184": {
+      "provider": "solotodo",
+      "product_id": "256184",
+      "store_id": "18",
+      "store_name": "Ripley",
+      "title": "Apple AirPods (4th gen) (MXP63AM/A)",
+      "last_notified_price_clp": 119990,
+      "lowest_seen_price_clp": 119990,
+      "last_notified_at": "2026-11-27T19:03:04.994641Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://simple.ripley.cl/apple-airpods-4-2000403715370p"
+    },
+    "solotodo:18:382308": {
+      "provider": "solotodo",
+      "product_id": "382308",
+      "store_id": "18",
+      "store_name": "Ripley",
+      "title": "Anker Soundcore P40i - Purpura",
+      "last_notified_price_clp": 39990,
+      "lowest_seen_price_clp": 39990,
+      "last_notified_at": "2026-11-27T19:03:05.270895Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://simple.ripley.cl/audifonos-tws-anc-soundcore-p40i-2000409927555"
+    },
+    "solotodo:18:406261": {
+      "provider": "solotodo",
+      "product_id": "406261",
+      "store_id": "18",
+      "store_name": "Ripley",
+      "title": "Apple AirPods 5 with Wireless MagSafe Charging Case USB-C (MKFT4AM/A)",
+      "last_notified_price_clp": 119990,
+      "lowest_seen_price_clp": 119990,
+      "last_notified_at": "2026-11-27T19:03:05.751044Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://simple.ripley.cl/airpods-5-ame-2000412935028p"
+    },
+    "solotodo:8147:243604": {
+      "provider": "solotodo",
+      "product_id": "243604",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Anker Soundcore Life Q30 - Pink",
+      "last_notified_price_clp": 44990,
+      "lowest_seen_price_clp": 44990,
+      "last_notified_at": "2026-11-27T19:03:06.261563Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.falabella.com/falabella-cl/product/152075094/audifono-over-ear-con-cancelacion-de-ruido-q30-soundcore/152075095"
+    },
+    "solotodo:8147:278854": {
+      "provider": "solotodo",
+      "product_id": "278854",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Samsung Galaxy Buds Core - Black (SM-R410NZKALTA / SM-R410NZKACHO)",
+      "last_notified_price_clp": 29990,
+      "lowest_seen_price_clp": 29990,
+      "last_notified_at": "2026-11-27T19:03:06.768391Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.falabella.com/falabella-cl/product/153190411/galaxy-buds-core-negro/153190412"
+    },
+    "solotodo:8147:356012": {
+      "provider": "solotodo",
+      "product_id": "356012",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Samsung Galaxy Buds3 FE - Black (SM-R420NZKALTA / SM-R420NZKACHO)",
+      "last_notified_price_clp": 89990,
+      "lowest_seen_price_clp": 89990,
+      "last_notified_at": "2026-11-27T19:03:10.756992Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.falabella.com/falabella-cl/product/153190405/galaxy-buds3-fe-negro/153190406"
+    },
+    "solotodo:8147:369273": {
+      "provider": "solotodo",
+      "product_id": "369273",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Xiaomi Redmi Buds 8 Lite - Black (M2539E1)",
+      "last_notified_price_clp": 23990,
+      "lowest_seen_price_clp": 23990,
+      "last_notified_at": "2026-11-27T19:03:08.744893Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.falabella.com/falabella-cl/product/151912749/audifonos-redmi-buds-8-lite-negro/151912750"
+    },
+    "solotodo:8148:356012": {
+      "provider": "solotodo",
+      "product_id": "356012",
+      "store_id": "8148",
+      "store_name": "Paris Marketplace",
+      "title": "Samsung Galaxy Buds3 FE - Black (SM-R420NZKALTA / SM-R420NZKACHO)",
+      "last_notified_price_clp": 89990,
+      "lowest_seen_price_clp": 89990,
+      "last_notified_at": "2026-11-27T19:03:11.258461Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.paris.cl/samsung-galaxy-buds3-fe-negro-MKKOLQEOPN.html"
+    },
+    "solotodo:8148:382502": {
+      "provider": "solotodo",
+      "product_id": "382502",
+      "store_id": "8148",
+      "store_name": "Paris Marketplace",
+      "title": "Samsung Galaxy Buds4 Pro - Black (SM-R640NZKACHO)",
+      "last_notified_price_clp": 179990,
+      "lowest_seen_price_clp": 179990,
+      "last_notified_at": "2026-11-27T19:03:11.760597Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.paris.cl/samsung-galaxy-buds4-pro-black-MKEZVNZNGC.html"
+    },
+    "solotodo:8148:382511": {
+      "provider": "solotodo",
+      "product_id": "382511",
+      "store_id": "8148",
+      "store_name": "Paris Marketplace",
+      "title": "Samsung Galaxy Buds4 - Black (SM-R540NZKACHO)",
+      "last_notified_price_clp": 124990,
+      "lowest_seen_price_clp": 124990,
+      "last_notified_at": "2026-11-27T19:03:09.778099Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.paris.cl/samsung-galaxy-buds4-black-MKQGIHSONP.html"
+    },
+    "solotodo:8148:382512": {
+      "provider": "solotodo",
+      "product_id": "382512",
+      "store_id": "8148",
+      "store_name": "Paris Marketplace",
+      "title": "Samsung Galaxy Buds4 - White (SM-R540NZWACHO)",
+      "last_notified_price_clp": 124990,
+      "lowest_seen_price_clp": 124990,
+      "last_notified_at": "2026-11-27T19:03:10.254154Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.paris.cl/samsung-galaxy-buds4-white-MKGBJKN9QD.html"
+    },
+    "solotodo:9:381352": {
+      "provider": "solotodo",
+      "product_id": "381352",
+      "store_id": "9",
+      "store_name": "Falabella",
+      "title": "Sony WF1000XM6 - Negro (WF1000XM6/BZUC)",
+      "last_notified_price_clp": 199990,
+      "lowest_seen_price_clp": 199990,
+      "last_notified_at": "2026-11-27T19:03:07.742939Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.falabella.com/falabella-cl/product/80717748/1000x-series-audifonos-inalambricos-con-noise-cancelling-wf-1000xm6-bzuc-sony/80717748"
+    },
+    "solotodo:9:382093": {
+      "provider": "solotodo",
+      "product_id": "382093",
+      "store_id": "9",
+      "store_name": "Falabella",
+      "title": "Anker Soundcore Aeroclip - Midnight",
+      "last_notified_price_clp": 79990,
+      "lowest_seen_price_clp": 79990,
+      "last_notified_at": "2026-11-27T19:03:09.253599Z",
+      "last_seen_at": "2026-11-27T19:03:11.760624Z",
+      "url": "https://www.falabella.com/falabella-cl/product/80704489/audifonos-open-ear-aeroclip-n/80704498"
+    }
+  }
 }
