@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:38:04.897175Z",
+  "updated_at": "2026-11-28T23:50:34.389768Z",
   "items": {
     "model:0 2 ch pro soundbar xiaomi": {
       "provider": "solotodo",
@@ -26,6 +26,90 @@
       "last_seen_at": "2026-11-28T23:38:04.895419Z",
       "url": "https://www.falabella.com/falabella-cl/product/120952002/Bafle-Baretone-MAX12MBU-con-microfono-120W-Negro/120952003"
     },
+    "model:180w blik powerboost": {
+      "provider": "solotodo",
+      "product_id": "361250",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Blik Powerboost 180W",
+      "last_notified_price_clp": 119990,
+      "lowest_seen_price_clp": 119990,
+      "last_notified_at": "2026-11-28T23:50:26.877353Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/149076360/parlante-bluetooth-portatil-blik-powerboost-180w-9-hrs/149076361"
+    },
+    "model:2 bose dusk flex soundlink": {
+      "provider": "solotodo",
+      "product_id": "256513",
+      "store_id": "11",
+      "store_name": "Paris",
+      "title": "Bose SoundLink Flex 2 - Blue Dusk",
+      "last_notified_price_clp": 124990,
+      "lowest_seen_price_clp": 124990,
+      "last_notified_at": "2026-11-28T23:50:27.378417Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.paris.cl/parlante-portatil-bluetooth-soundlink-flex-ii-blue-875638999.html"
+    },
+    "model:2 bose flex fog soundlink": {
+      "provider": "solotodo",
+      "product_id": "381925",
+      "store_id": "18",
+      "store_name": "Ripley",
+      "title": "Bose SoundLink Flex 2 - Fog Grey",
+      "last_notified_price_clp": 129990,
+      "lowest_seen_price_clp": 129990,
+      "last_notified_at": "2026-11-28T23:50:30.368469Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://simple.ripley.cl/parlante-bluetooth-bose-flex-gen-ii-2000411449038p"
+    },
+    "model:3 go harman kardon play": {
+      "provider": "solotodo",
+      "product_id": "232285",
+      "store_id": "18",
+      "store_name": "Ripley",
+      "title": "Harman Kardon Go + Play 3 (Negro) (HKGOPLAY3BLKAM)",
+      "last_notified_price_clp": 209990,
+      "lowest_seen_price_clp": 209990,
+      "last_notified_at": "2026-11-28T23:50:22.873367Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://simple.ripley.cl/parlante-bluetooth-harman-kardon-go-play-3-negro-2000401616730p"
+    },
+    "model:3i boom go soundcore": {
+      "provider": "solotodo",
+      "product_id": "396459",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Soundcore Boom Go 3i - Blanco",
+      "last_notified_price_clp": 39990,
+      "lowest_seen_price_clp": 39990,
+      "last_notified_at": "2026-11-28T23:50:31.389637Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/155011569/parlante-bluetooth-boom-go-3i-soundcore/155011571"
+    },
+    "model:4 boom logitech plus": {
+      "provider": "solotodo",
+      "product_id": "393231",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Logitech Boom 4 Plus - Negro",
+      "last_notified_price_clp": 159990,
+      "lowest_seen_price_clp": 159990,
+      "last_notified_at": "2026-11-28T23:50:32.374177Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/154136484/parlante-bluetooth-logitech-ue-boom-4-plus-negro/154136485"
+    },
+    "model:4 logitech megaboom plus": {
+      "provider": "solotodo",
+      "product_id": "393208",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Logitech Megaboom 4 Plus - Azul",
+      "last_notified_price_clp": 209990,
+      "lowest_seen_price_clp": 209990,
+      "last_notified_at": "2026-11-28T23:50:34.386987Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/154116685/parlante-bluetooth-logitech-ue-megaboom-4-plus-azul/154116686"
+    },
     "model:4 logitech wonderboom": {
       "provider": "solotodo",
       "product_id": "382860",
@@ -35,8 +119,56 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 79990,
       "last_notified_at": "2026-11-28T23:37:54.301572Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://www.falabella.com/falabella-cl/product/151938926/parlante-logitech-azul-port-wonderboom-4/151938927"
+    },
+    "model:5 aura harman kardon studio": {
+      "provider": "solotodo",
+      "product_id": "382774",
+      "store_id": "11",
+      "store_name": "Paris",
+      "title": "Harman Kardon Aura Studio 5 (Negro)",
+      "last_notified_price_clp": 199990,
+      "lowest_seen_price_clp": 199990,
+      "last_notified_at": "2026-11-28T23:50:25.379277Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.paris.cl/parlante-bluetooth-aura-studio-5-negro-425653999.html"
+    },
+    "model:5 clip jbl": {
+      "provider": "solotodo",
+      "product_id": "247697",
+      "store_id": "9",
+      "store_name": "Falabella",
+      "title": "JBL Clip 5 - Negro (JBLCLIP5BLKAM)",
+      "last_notified_price_clp": 39990,
+      "lowest_seen_price_clp": 39990,
+      "last_notified_at": "2026-11-28T23:50:30.891339Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/17188061/jbl-parlante-bluetooth-clip-5-negro/17188061"
+    },
+    "model:6 charge jbl squad": {
+      "provider": "solotodo",
+      "product_id": "376398",
+      "store_id": "11",
+      "store_name": "Paris",
+      "title": "JBL Charge 6 Squad (JBLCHARGE6SQUADAM)",
+      "last_notified_price_clp": 124990,
+      "lowest_seen_price_clp": 124990,
+      "last_notified_at": "2026-11-28T23:50:29.401749Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.paris.cl/parlante-bluetooth-charge-6-squad-493041999.html"
+    },
+    "model:8 harman kardon onyx studio": {
+      "provider": "solotodo",
+      "product_id": "209154",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Harman Kardon Onyx Studio 8 (Negro)",
+      "last_notified_price_clp": 129990,
+      "lowest_seen_price_clp": 129990,
+      "last_notified_at": "2026-11-28T23:50:29.874390Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/124813945/Altavoz-Harman-Kardon-Onyx-Studio-8-Negro/124813946"
     },
     "model:80 blik surreal": {
       "provider": "solotodo",
@@ -71,7 +203,7 @@
       "last_notified_price_clp": 139990,
       "lowest_seen_price_clp": 139990,
       "last_notified_at": "2026-11-28T23:37:55.798081Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://www.paris.cl/parlante-portatil-onyx-studio-9-negro-168463999.html"
     },
     "model:a521 aiwa aw": {
@@ -83,8 +215,32 @@
       "last_notified_price_clp": 64990,
       "lowest_seen_price_clp": 64990,
       "last_notified_at": "2026-11-28T23:37:54.797956Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://www.falabella.com/falabella-cl/product/153724380/parlante-portatil-bluetooth-aiwa-90w-con-radio-fm-aw-a521/153724381"
+    },
+    "model:acton iii marshall": {
+      "provider": "solotodo",
+      "product_id": "188698",
+      "store_id": "9",
+      "store_name": "Falabella",
+      "title": "Marshall Acton III - Black",
+      "last_notified_price_clp": 179990,
+      "lowest_seen_price_clp": 179990,
+      "last_notified_at": "2026-11-28T23:50:23.877082Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/17123294/Parlante-Bluetooth-Acton-Iii-Negro-Marshall/17123294"
+    },
+    "model:aiwa aw aws10btb s10bt": {
+      "provider": "solotodo",
+      "product_id": "224366",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Aiwa AW-S10BT / AWS10BTB",
+      "last_notified_price_clp": 27990,
+      "lowest_seen_price_clp": 27990,
+      "last_notified_at": "2026-11-28T23:50:33.881416Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/126120491/Parlante-Bluetooth-Aiwa-20w-Portatil-Ipx5-Con-Tws-Aws-10bt/126120492"
     },
     "model:aiwa aw b403": {
       "provider": "solotodo",
@@ -95,7 +251,7 @@
       "last_notified_price_clp": 39990,
       "lowest_seen_price_clp": 39990,
       "last_notified_at": "2026-11-28T23:37:59.300666Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://www.falabella.com/falabella-cl/product/148488758/parlante-bluetooth-boombox-aiwa-70w-funcion-tws-aw-b403/148488759"
     },
     "model:aiwa aw h51bt": {
@@ -107,8 +263,32 @@
       "last_notified_price_clp": 99990,
       "lowest_seen_price_clp": 99990,
       "last_notified_at": "2026-11-28T23:37:56.298558Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://simple.ripley.cl/parlante-bluetooth-aiwa-awh51bt-2000408418375p"
+    },
+    "model:aiwa aw q260": {
+      "provider": "solotodo",
+      "product_id": "383768",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Aiwa AW-Q260 - Negro",
+      "last_notified_price_clp": 22990,
+      "lowest_seen_price_clp": 22990,
+      "last_notified_at": "2026-11-28T23:50:26.372224Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/151091889/parlante-portatil-bluetooth-15w-impermeable-tws-aiwa-aw-q260/151091890"
+    },
+    "model:aiwa aw q680": {
+      "provider": "solotodo",
+      "product_id": "383769",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Aiwa AW-Q680",
+      "last_notified_price_clp": 39990,
+      "lowest_seen_price_clp": 39990,
+      "last_notified_at": "2026-11-28T23:50:31.871491Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://simple.ripley.cl/MPM10003216904"
     },
     "model:aiwa aw s144bt": {
       "provider": "solotodo",
@@ -119,8 +299,20 @@
       "last_notified_price_clp": 29990,
       "lowest_seen_price_clp": 29990,
       "last_notified_at": "2026-11-28T23:38:02.299906Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://simple.ripley.cl/MPM10003705110"
+    },
+    "model:aiwa aw s544bt": {
+      "provider": "solotodo",
+      "product_id": "259012",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Aiwa AW-S544BT",
+      "last_notified_price_clp": 83691,
+      "lowest_seen_price_clp": 83691,
+      "last_notified_at": "2026-11-28T23:50:24.922866Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://simple.ripley.cl/MPM10002641113"
     },
     "model:aiwa aw s54bt": {
       "provider": "solotodo",
@@ -131,7 +323,7 @@
       "last_notified_price_clp": 89990,
       "lowest_seen_price_clp": 89990,
       "last_notified_at": "2026-11-28T23:38:00.810174Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://www.falabella.com/falabella-cl/product/160565777/parlante-portatil-cubo-bluetooth-aiwa-ipx5-60w-aw-s54bt/160565778"
     },
     "model:aiwa aws244bt": {
@@ -143,7 +335,7 @@
       "last_notified_price_clp": 51291,
       "lowest_seen_price_clp": 51291,
       "last_notified_at": "2026-11-28T23:38:01.298875Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://simple.ripley.cl/MPM10001030418"
     },
     "model:basslinex lite sleve": {
@@ -155,7 +347,7 @@
       "last_notified_price_clp": 39990,
       "lowest_seen_price_clp": 39990,
       "last_notified_at": "2026-11-28T23:37:53.297585Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://www.falabella.com/falabella-cl/product/80680464/Parlante-Bluetooth-BasslineX-Lite-Sleve/80680464"
     },
     "model:blik powerbass120": {
@@ -167,8 +359,20 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 79990,
       "last_notified_at": "2026-11-28T23:37:59.802796Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://www.falabella.com/falabella-cl/product/80726499/parlante-bluetooth-portatil-blik-powerbass120-blk-blik/80726499"
+    },
+    "model:blik powerbass30": {
+      "provider": "solotodo",
+      "product_id": "359641",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Blik Powerbass30 - Black",
+      "last_notified_price_clp": 27990,
+      "lowest_seen_price_clp": 27990,
+      "last_notified_at": "2026-11-28T23:50:33.385441Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/148441306/Parlante-Bluetooth-Portatil-Blik-Powerbass30-30W-34-Hrs/148441307"
     },
     "model:blik revo x": {
       "provider": "solotodo",
@@ -182,6 +386,18 @@
       "last_seen_at": "2026-11-28T23:38:04.895419Z",
       "url": "https://simple.ripley.cl/parlante-karaoke-blik-revo-x-bluetooth-2000411330404p"
     },
+    "model:bose flex soundlink": {
+      "provider": "solotodo",
+      "product_id": "128803",
+      "store_id": "11",
+      "store_name": "Paris",
+      "title": "Bose SoundLink Flex - Black",
+      "last_notified_price_clp": 124990,
+      "lowest_seen_price_clp": 124990,
+      "last_notified_at": "2026-11-28T23:50:28.889993Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.paris.cl/parlante-bluetooth-30w-flex-black-111921999.html"
+    },
     "model:bounce lg": {
       "provider": "solotodo",
       "product_id": "278052",
@@ -191,7 +407,7 @@
       "last_notified_price_clp": 99990,
       "lowest_seen_price_clp": 99990,
       "last_notified_at": "2026-11-28T23:38:03.801496Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://simple.ripley.cl/parlante-bluetooth-lg-xboom-bounce-by-william-2000406686516p"
     },
     "model:desktop xiaomi": {
@@ -254,6 +470,30 @@
       "last_seen_at": "2026-11-28T23:38:04.895419Z",
       "url": "https://simple.ripley.cl/soundbar-bluetooth-hisense-h2100-21-ch-2000406714219p"
     },
+    "model:hw ls51h samsung": {
+      "provider": "solotodo",
+      "product_id": "395209",
+      "store_id": "8148",
+      "store_name": "Paris Marketplace",
+      "title": "Samsung HW-LS51H",
+      "last_notified_price_clp": 179990,
+      "lowest_seen_price_clp": 179990,
+      "last_notified_at": "2026-11-28T23:50:24.382427Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.paris.cl/music-studio-5-ls51h-parlante-inalambrico-wi-fi-bluetooth-2026-MK3IICZZVA.html"
+    },
+    "model:ld lidimi s878": {
+      "provider": "solotodo",
+      "product_id": "418340",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Lidimi Lidimi LD-S878",
+      "last_notified_price_clp": 40990,
+      "lowest_seen_price_clp": 40990,
+      "last_notified_at": "2026-11-28T23:50:32.876571Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/158915575/parlante-bluetooth-lidimi-2-en-1-desmontable-20w-tws-luces-rgb-usb-tf-radio-fm-negro/158915576"
+    },
     "model:lg rnc5 xboom": {
       "provider": "solotodo",
       "product_id": "198102",
@@ -265,6 +505,18 @@
       "last_notified_at": "2026-11-28T23:38:04.895361Z",
       "last_seen_at": "2026-11-28T23:38:04.895419Z",
       "url": "https://www.paris.cl/lg-xboom-rnc5-or-karaoke-or-bass-boost-or-bluetooth-or-300w-MKS7P3QFB4.html"
+    },
+    "model:lg rock xboom": {
+      "provider": "solotodo",
+      "product_id": "396117",
+      "store_id": "8148",
+      "store_name": "Paris Marketplace",
+      "title": "LG xboom Rock - Black",
+      "last_notified_price_clp": 29990,
+      "lowest_seen_price_clp": 29990,
+      "last_notified_at": "2026-11-28T23:50:22.570965Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.paris.cl/parlante-lg-xboom-rock-sonido-potente-estandar-militar-negro-MKYP4U7S32.html"
     },
     "model:lg s20a": {
       "provider": "solotodo",
@@ -290,6 +542,18 @@
       "last_seen_at": "2026-11-28T23:38:04.895419Z",
       "url": "https://simple.ripley.cl/soundbar-lg-sqc1-dolby-digital-2000397223127p"
     },
+    "model:mini xiaomi": {
+      "provider": "solotodo",
+      "product_id": "357044",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Xiaomi Bluetooth Speaker Mini",
+      "last_notified_price_clp": 24990,
+      "lowest_seen_price_clp": 24990,
+      "last_notified_at": "2026-11-28T23:50:27.876551Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/151256013/xiaomi-bluetooth-speaker-mini-nergo/151256014"
+    },
     "model:mx samsung st40f": {
       "provider": "solotodo",
       "product_id": "366642",
@@ -299,8 +563,44 @@
       "last_notified_price_clp": 134991,
       "lowest_seen_price_clp": 134991,
       "last_notified_at": "2026-11-28T23:38:01.803002Z",
-      "last_seen_at": "2026-11-28T23:38:04.895419Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
       "url": "https://www.lider.cl/ip/Parlante-Sound-Tower-MX-ST40F-160W-Party-Speaker/00880609764691"
+    },
+    "model:mx samsung st50f": {
+      "provider": "solotodo",
+      "product_id": "366644",
+      "store_id": "11",
+      "store_name": "Paris",
+      "title": "Samsung MX-ST50F/ZS",
+      "last_notified_price_clp": 219990,
+      "lowest_seen_price_clp": 219990,
+      "last_notified_at": "2026-11-28T23:50:23.379817Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.paris.cl/parlante-bluetooth-sound-tower-mx-st50f-240w-2025-345524999.html"
+    },
+    "model:sony srs ult30": {
+      "provider": "solotodo",
+      "product_id": "300347",
+      "store_id": "9",
+      "store_name": "Falabella",
+      "title": "Sony SRS-ULT30/HC",
+      "last_notified_price_clp": 109990,
+      "lowest_seen_price_clp": 109990,
+      "last_notified_at": "2026-11-28T23:50:25.871633Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.solotodo.cl/products/300347-sony-srs-ult30hc"
+    },
+    "model:xiaomi": {
+      "provider": "solotodo",
+      "product_id": "357040",
+      "store_id": "8147",
+      "store_name": "Falabella Marketplace",
+      "title": "Xiaomi Bluetooth Speaker - Black (57962)",
+      "last_notified_price_clp": 49990,
+      "lowest_seen_price_clp": 49990,
+      "last_notified_at": "2026-11-28T23:50:28.373252Z",
+      "last_seen_at": "2026-11-28T23:50:34.387080Z",
+      "url": "https://www.falabella.com/falabella-cl/product/151045922/xiaomi-bluetooth-speaker/151045923"
     }
   }
 }
