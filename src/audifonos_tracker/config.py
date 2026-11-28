@@ -49,6 +49,7 @@ class SoloTodoProviderConfig(BaseModel):
     page_size: int = Field(default=20, ge=1, le=100)
     max_pages: int = Field(default=5, ge=1)
     entities_batch_size: int = Field(default=20, ge=1, le=50)
+    extra_params: dict[str, str] = Field(default_factory=dict)
 
 
 class KnastaProviderConfig(BaseModel):

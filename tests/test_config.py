@@ -29,7 +29,10 @@ def test_load_speakers_config_yaml() -> None:
     assert 0 <= cfg.price_range.min_clp <= cfg.price_range.max_clp
     assert cfg.include_keywords == []
     assert cfg.providers.solotodo.category_id == 25
-    assert cfg.providers.knasta.base_query == "parlante"
+    assert cfg.providers.solotodo.extra_params == {"mmc_categories": "504823"}
+    assert cfg.providers.knasta.base_query == "parlante bluetooth portatil"
+    assert "soundbar" in cfg.exclude_keywords
+    assert "partybox" in cfg.exclude_keywords
     assert cfg.state.path == "state/seen_parlantes.json"
     assert cfg.notifications.icon == "🔊"
     assert cfg.deduplicate_by_model is True

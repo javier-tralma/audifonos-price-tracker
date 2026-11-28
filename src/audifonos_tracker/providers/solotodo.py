@@ -107,16 +107,18 @@ class SoloTodoProvider:
 
         candidates: dict[int, dict[str, Any]] = {}
         for page in range(1, st_cfg.max_pages + 1):
+            browse_params = {
+                "countries": str(st_cfg.country_id),
+                "page": str(page),
+                "page_size": str(st_cfg.page_size),
+                "offer_price_usd_min": f"{usd_min:.4f}",
+                "offer_price_usd_max": f"{usd_max:.4f}",
+                "exclude_refurbished": str(config.exclude_refurbished).lower(),
+                **st_cfg.extra_params,
+            }
             resp = self._client.get(
                 f"{SOLOTODO_API_BASE}/categories/{st_cfg.category_id}/browse/",
-                params={
-                    "countries": str(st_cfg.country_id),
-                    "page": str(page),
-                    "page_size": str(st_cfg.page_size),
-                    "offer_price_usd_min": f"{usd_min:.4f}",
-                    "offer_price_usd_max": f"{usd_max:.4f}",
-                    "exclude_refurbished": str(config.exclude_refurbished).lower(),
-                },
+                params=browse_params,
                 headers=JSON_HEADERS,
             )
             payload = resp.json()

@@ -1,11 +1,12 @@
 price_range:
   min_clp: 20000
-  max_clp: 150000
+  max_clp: 250000
 
-# Vacío para buscar parlantes de TODAS las marcas disponibles
+# Vacío para buscar parlantes Bluetooth portátiles de TODAS las marcas
 include_keywords: []
 
 exclude_keywords:
+  # Accesorios
   - funda
   - estuche
   - carcasa
@@ -23,7 +24,27 @@ exclude_keywords:
   - repuesto
   - protector
   - microfono
+  # Barras de sonido, equipos grandes y audio no portátil
+  - soundbar
+  - barra de sonido
+  - home theater
+  - subwoofer
+  - minicomponente
+  - microcomponente
+  - torre
+  - partybox
+  - party box
+  - party speaker
+  - karaoke
+  - caja activa
+  - caja pasiva
+  - amplificador
+  - receiver
   - tornamesa
+  - monitor de estudio
+  - escritorio
+  - desktop
+  - de techo
   - combo
   - televisor
   - smart tv
@@ -31,7 +52,6 @@ exclude_keywords:
   - audifono
   - coaxial
   - componente auto
-  - de techo
   - parlante para auto
   - parlantes para auto
 
@@ -67,8 +87,10 @@ providers:
     page_size: 20
     max_pages: 15
     entities_batch_size: 20
+    extra_params:
+      mmc_categories: "504823"  # Parlante Portátil Bluetooth
   knasta:
     enabled: true
-    base_query: parlante
+    base_query: parlante bluetooth portatil
     search_per_keyword: false
     max_pages: 6

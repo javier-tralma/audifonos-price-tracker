@@ -313,3 +313,37 @@ def test_solotodo_new_entity_beats_cheaper_refurbished_and_sanitizes_url() -> No
     assert offers[0].is_refurbished is False
     assert offers[0].price_clp == 219990
     assert offers[0].url == "https://www.solotodo.cl/products/355272-apple-airpods-pro-3-mfhp4ama"
+
+
+def test_solotodo_forwards_extra_browse_params() -> None:
+    seen_params: dict[str, str] = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/currencies/":
+            return httpx.Response(200, json=CURRENCIES_PAYLOAD)
+        if request.url.path == "/stores/":
+            return httpx.Response(200, json=STORES_PAYLOAD)
+        if request.url.path == "/categories/25/browse/":
+            seen_params.update(dict(request.url.params))
+            return httpx.Response(200, json={"count": 0, "results": []})
+        raise AssertionError(f"Unexpected URL: {request.url}")
+
+    config = MonitorConfig(
+        http=HttpConfig(max_retries=0, request_delay_seconds=0.0),
+        providers={
+            "solotodo": {
+                "category_id": 25,
+                "extra_params": {"mmc_categories": "504823"},
+            }
+        },
+    )
+
+    with ResilientHttpClient(
+        config.http,
+        transport=httpx.MockTransport(handler),
+        sleep_fn=lambda _: None,
+    ) as client:
+        offers = SoloTodoProvider(client).fetch_offers(config)
+
+    assert offers == []
+    assert seen_params["mmc_categories"] == "504823"
