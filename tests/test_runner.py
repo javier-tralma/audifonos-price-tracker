@@ -47,7 +47,7 @@ def _knasta_offer(pid: str, price: int) -> Offer:
         product_id=pid,
         store_id="falabella",
         store_name="Falabella",
-        title=f"Audífonos Sony WH-CH720N {pid}",
+        title=f"Audífonos Sony Serie {pid}",
         brand="Sony",
         price_clp=price,
         habitual_price_clp=120000,
@@ -80,7 +80,7 @@ def test_runner_isolates_solotodo_cloudflare_block_and_still_reports_knasta(
     assert notifier.sent[0].offer.product_id == "1"
     assert state_path.exists()
     persisted = json.loads(state_path.read_text(encoding="utf-8"))
-    assert "knasta:falabella:1" in persisted["items"]
+    assert _knasta_offer("1", 79990).model_key in persisted["items"]
 
 
 def test_runner_dry_run_prints_alerts_without_telegram_or_state_mutation(
@@ -127,7 +127,7 @@ def test_runner_init_state_records_baseline_without_notifying(tmp_path: Path) ->
     assert summary.exit_code == 0
     assert notifier.sent == []
     persisted = json.loads(state_path.read_text(encoding="utf-8"))
-    assert "knasta:falabella:seed1" in persisted["items"]
+    assert _knasta_offer("seed1", 79990).model_key in persisted["items"]
 
 
 def test_runner_respects_max_per_run_and_skips_state_on_send_error(tmp_path: Path) -> None:
@@ -153,7 +153,7 @@ def test_runner_respects_max_per_run_and_skips_state_on_send_error(tmp_path: Pat
     assert summary.exit_code == 0
     assert [c.offer.product_id for c in notifier.sent] == ["p1"]
     persisted = json.loads(state_path.read_text(encoding="utf-8"))
-    assert list(persisted["items"].keys()) == ["knasta:falabella:p1"]
+    assert list(persisted["items"].keys()) == [_knasta_offer("p1", 50000).model_key]
 
 
 def test_runner_returns_exit_code_1_when_all_providers_fail(tmp_path: Path) -> None:
@@ -201,4 +201,4 @@ def test_runner_persists_already_sent_alerts_when_later_notification_crashes(
         )
 
     persisted = json.loads(state_path.read_text(encoding="utf-8"))
-    assert list(persisted["items"].keys()) == ["knasta:falabella:first"]
+    assert list(persisted["items"].keys()) == [_knasta_offer("first", 50000).model_key]

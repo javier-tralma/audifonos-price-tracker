@@ -68,6 +68,7 @@ class MonitorConfig(BaseModel):
     exclude_keywords: list[str] = Field(default_factory=list)
     exclude_refurbished: bool = True
     only_real_opportunities: bool = True
+    deduplicate_by_model: bool = True
     opportunities: OpportunitiesConfig = Field(default_factory=OpportunitiesConfig)
     notifications: NotificationsConfig = Field(default_factory=NotificationsConfig)
     state: StateConfig = Field(default_factory=StateConfig)

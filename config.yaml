@@ -30,6 +30,7 @@ exclude_keywords:
 
 exclude_refurbished: true
 only_real_opportunities: true
+deduplicate_by_model: true
 
 opportunities:
   min_discount_pct: 10.0

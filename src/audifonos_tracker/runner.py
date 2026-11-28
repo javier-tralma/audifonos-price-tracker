@@ -84,9 +84,11 @@ def run_monitor(
     filtered = filter_and_rank_offers(all_offers, config)
     resolved_state_path = Path(state_path) if state_path is not None else Path(config.state.path)
     store = StateStore.load(resolved_state_path)
+    dedup_by_model = config.deduplicate_by_model
     candidates = store.evaluate_alerts(
         filtered,
         min_price_drop_pct=config.notifications.min_price_drop_pct,
+        deduplicate_by_model=dedup_by_model,
     )
 
     capped = candidates[: config.notifications.max_per_run]
@@ -106,9 +108,9 @@ def run_monitor(
                 print(format_plain_alert(candidate))
     elif init_state:
         for candidate in candidates:
-            store.record_notified(candidate.offer)
+            store.record_notified(candidate.offer, deduplicate_by_model=dedup_by_model)
         if succeeded:
-            store.touch_seen(filtered)
+            store.touch_seen(filtered, deduplicate_by_model=dedup_by_model)
             store.prune(prune_after_days=config.state.prune_after_days)
             state_saved = store.save()
         logger.info("Initialized state with %d offers (no Telegram messages sent)", len(candidates))
@@ -130,11 +132,11 @@ def run_monitor(
                         exc,
                     )
                     continue
-                store.record_notified(candidate.offer)
+                store.record_notified(candidate.offer, deduplicate_by_model=dedup_by_model)
                 notified_count += 1
         finally:
             if succeeded:
-                store.touch_seen(filtered)
+                store.touch_seen(filtered, deduplicate_by_model=dedup_by_model)
                 store.prune(prune_after_days=config.state.prune_after_days)
                 state_saved = store.save()
 

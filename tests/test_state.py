@@ -141,3 +141,64 @@ def test_state_touch_seen_prevents_pruning_active_offers(tmp_path: Path) -> None
     pruned = reloaded.prune(prune_after_days=60, now=later)
     assert pruned == 0
     assert "knasta:falabella:active_item" in reloaded.items
+
+
+def test_state_deduplicates_across_stores_and_colors_by_model_including_legacy_entries(
+    tmp_path: Path,
+) -> None:
+    store = StateStore(tmp_path / "seen.json")
+    # Simulate an existing legacy per-store entry already in state/seen.json
+    store.items["solotodo:18:100"] = SeenItem(
+        provider="solotodo",
+        product_id="100",
+        store_id="18",
+        store_name="Falabella",
+        title="Sony WH-CH720N - Blue (WH-CH720N/LZUC)",
+        last_notified_price_clp=52990,
+        lowest_seen_price_clp=52990,
+        last_notified_at=NOW - timedelta(hours=2),
+        last_seen_at=NOW - timedelta(hours=2),
+        url="https://www.falabella.com/item",
+    )
+
+    same_model_other_store = Offer(
+        provider="solotodo",
+        product_id="101",
+        store_id="19",
+        store_name="Ripley",
+        title="Sony WH-CH720N - Black (WH-CH720N/BZUC)",
+        brand="Sony",
+        price_clp=51990,  # Only ~1.9% cheaper -> should NOT re-alert
+        url="https://simple.ripley.cl/item",
+        observed_at=NOW,
+    )
+    same_model_big_drop = Offer(
+        provider="solotodo",
+        product_id="102",
+        store_id="20",
+        store_name="Paris",
+        title="Sony WH-CH720N - White (WH-CH720N/WZUC)",
+        brand="Sony",
+        price_clp=47990,  # ~9.4% cheaper >= 5% -> SHOULD alert
+        url="https://www.paris.cl/item",
+        observed_at=NOW,
+    )
+
+    skipped = store.evaluate_alerts(
+        [same_model_other_store],
+        min_price_drop_pct=5.0,
+        deduplicate_by_model=True,
+    )
+    assert skipped == []
+
+    alerted = store.evaluate_alerts(
+        [same_model_big_drop],
+        min_price_drop_pct=5.0,
+        deduplicate_by_model=True,
+    )
+    assert len(alerted) == 1
+    assert alerted[0].reason == "price_drop"
+    assert alerted[0].previous_price_clp == 52990
+
+    store.record_notified(same_model_big_drop, now=NOW, deduplicate_by_model=True)
+    assert same_model_big_drop.model_key in store.items

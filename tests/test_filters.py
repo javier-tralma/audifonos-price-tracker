@@ -73,6 +73,7 @@ def test_filter_only_real_opportunities_for_knasta_and_solotodo() -> None:
     cfg = MonitorConfig(
         include_keywords=[],
         only_real_opportunities=True,
+        deduplicate_by_model=False,
         opportunities=OpportunitiesConfig(min_discount_pct=10.0, solotodo_min_discount_pct=0.0),
     )
     offers = [
@@ -158,7 +159,11 @@ def test_filter_solotodo_min_discount_threshold_when_configured() -> None:
 
 
 def test_filter_ranks_opportunities_and_higher_discounts_first() -> None:
-    cfg = MonitorConfig(include_keywords=[], only_real_opportunities=False)
+    cfg = MonitorConfig(
+        include_keywords=[],
+        only_real_opportunities=False,
+        deduplicate_by_model=False,
+    )
     offers = [
         _offer(
             product_id="regular",
@@ -210,3 +215,133 @@ def test_filter_matches_hyphenated_brands_and_preserves_wired_headphones() -> No
 
     result = filter_and_rank_offers(offers, cfg)
     assert [o.product_id for o in result] == ["wired_ok"]
+
+
+def test_filter_deduplicates_to_one_cheapest_offer_per_model_across_colors_and_stores() -> None:
+    cfg = MonitorConfig(
+        price_range={"min_clp": 20000, "max_clp": 100000},
+        include_keywords=["sony", "xiaomi", "huawei"],
+        only_real_opportunities=False,
+        deduplicate_by_model=True,
+    )
+    offers = [
+        _offer(
+            product_id="1",
+            provider="solotodo",
+            store_id="1",
+            store_name="Ripley",
+            title="Sony WH-CH720N - Blue (WH-CH720N/LZUC)",
+            brand="Sony",
+            price_clp=54990,
+        ),
+        _offer(
+            product_id="1",
+            provider="solotodo",
+            store_id="2",
+            store_name="Falabella",
+            title="Sony WH-CH720N - Blue (WH-CH720N/LZUC)",
+            brand="Sony",
+            price_clp=52990,
+        ),
+        _offer(
+            product_id="2",
+            provider="solotodo",
+            store_id="3",
+            store_name="Hites",
+            title="Sony WH-CH520 - Blue (WH-CH520/LZ UC)",
+            brand="Sony",
+            price_clp=29990,
+        ),
+        _offer(
+            product_id="3",
+            provider="solotodo",
+            store_id="4",
+            store_name="Ripley",
+            title="Sony WH-CH520 - Pink (WH-CH520/PZ UC)",
+            brand="Sony",
+            price_clp=32990,
+        ),
+        _offer(
+            product_id="4",
+            provider="solotodo",
+            store_id="5",
+            store_name="Ripley Marketplace",
+            title="Sony WH-CH530 - White (WH-CH530/W UC)",
+            brand="Sony",
+            price_clp=38490,
+        ),
+        _offer(
+            product_id="5",
+            provider="solotodo",
+            store_id="6",
+            store_name="SCGlobal",
+            title="Sony WF-C510 True Wireless - Blue (WF-C510/LZ UC)",
+            brand="Sony",
+            price_clp=29990,
+        ),
+        _offer(
+            product_id="6",
+            provider="solotodo",
+            store_id="7",
+            store_name="Falabella",
+            title="Sony WF-C510 True Wireless - Yellow (WF-C510/YZ UC)",
+            brand="Sony",
+            price_clp=32990,
+        ),
+        _offer(
+            product_id="7",
+            provider="knasta",
+            store_id="paris",
+            store_name="Paris",
+            title="Audífonos Sony WH-CH720N Negro",
+            brand=None,
+            price_clp=55990,
+        ),
+    ]
+
+    result = filter_and_rank_offers(offers, cfg)
+    by_price = {(o.title, o.store_name, o.price_clp) for o in result}
+    assert len(result) == 4  # WH-CH720N, WH-CH520, WH-CH530, WF-C510
+    assert ("Sony WH-CH720N - Blue (WH-CH720N/LZUC)", "Falabella", 52990) in by_price
+    assert ("Sony WH-CH520 - Blue (WH-CH520/LZ UC)", "Hites", 29990) in by_price
+    assert ("Sony WH-CH530 - White (WH-CH530/W UC)", "Ripley Marketplace", 38490) in by_price
+    assert ("Sony WF-C510 True Wireless - Blue (WF-C510/LZ UC)", "SCGlobal", 29990) in by_price
+
+
+def test_canonical_model_key_collapses_retail_color_codes_and_product_lines() -> None:
+    from audifonos_tracker.models import canonical_model_key
+
+    # Sony color suffixes after slash
+    assert canonical_model_key("Audífonos In Ear Sony WF-C710N/B Negro") == canonical_model_key(
+        "Audífonos In Ear Sony WF-C710N/W Blanco"
+    )
+    assert canonical_model_key("Audífonos In Ear Sony WF-C710N/L Azul") == canonical_model_key(
+        "Sony WF-C710N - Blue (WF-C710N/LZ UC)"
+    )
+
+    # Sony hyphenated vs joined model code
+    assert canonical_model_key("Audífonos Noise Cancelling WH-ULT900N Blanco") == (
+        canonical_model_key("Audífonos Headphones Sony WHULT900N/H Gris")
+    )
+
+    # Huawei / Samsung marketing title variants
+    assert canonical_model_key("Audífonos Bluetooth FreeClip Negro") == canonical_model_key(
+        "Audífonos Inalámbricos Huawei FreeClip con Diseño Open-Ear y Resistencia IP54 Negro"
+    )
+    assert canonical_model_key("Audífonos Bluetooth Freebuds 7i Pink") == canonical_model_key(
+        "Audífono Bluetooth Freebuds 7i TWS Gris S/M Blanco"
+    )
+    assert canonical_model_key("Audífonos Bluetooth Galaxy Buds 3 FE Negro") == canonical_model_key(
+        "Audífonos On Ear Samsung Buds 3 FE"
+    )
+
+    # Distinct models remain distinct
+    assert canonical_model_key("Sony WH-CH520 - Blue") != canonical_model_key(
+        "Sony WH-CH530 - White"
+    )
+    assert canonical_model_key("Apple AirPods 4") != canonical_model_key(
+        "Apple AirPods 4 con Cancelación Activa de Ruido"
+    )
+    assert canonical_model_key("Huawei FreeBuds SE 2") != canonical_model_key(
+        "Huawei FreeBuds SE 3"
+    )

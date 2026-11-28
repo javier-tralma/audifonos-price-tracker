@@ -9,7 +9,7 @@ from pathlib import Path
 
 from pydantic import BaseModel, Field
 
-from audifonos_tracker.models import AlertCandidate, Offer
+from audifonos_tracker.models import AlertCandidate, Offer, canonical_model_key
 
 
 class SeenItem(BaseModel):
@@ -56,28 +56,63 @@ class StateStore:
         parsed = SeenStateFile.model_validate_json(raw_text)
         return cls(state_path, items=parsed.items, updated_at=parsed.updated_at)
 
+    @staticmethod
+    def _key_for(offer: Offer, *, deduplicate_by_model: bool) -> str:
+        return offer.model_key if deduplicate_by_model else offer.dedup_key
+
+    def _previous_notified_price(
+        self,
+        offer: Offer,
+        *,
+        deduplicate_by_model: bool,
+        legacy_prices_by_model: dict[str, int] | None = None,
+    ) -> int | None:
+        key = self._key_for(offer, deduplicate_by_model=deduplicate_by_model)
+        existing = self.items.get(key)
+        if existing is not None:
+            return existing.last_notified_price_clp
+        if deduplicate_by_model and legacy_prices_by_model is not None:
+            return legacy_prices_by_model.get(key)
+        return None
+
+    def _index_legacy_prices_by_model(self) -> dict[str, int]:
+        prices: dict[str, int] = {}
+        for item_key, item in self.items.items():
+            if item_key.startswith("model:"):
+                continue
+            model_key = f"model:{canonical_model_key(item.title)}"
+            prev = prices.get(model_key)
+            if prev is None or item.last_notified_price_clp < prev:
+                prices[model_key] = item.last_notified_price_clp
+        return prices
+
     def evaluate_alerts(
         self,
         offers: Iterable[Offer],
         *,
         min_price_drop_pct: float,
+        deduplicate_by_model: bool = False,
     ) -> list[AlertCandidate]:
         """Return offers that are either unseen or dropped by >= min_price_drop_pct."""
         candidates: list[AlertCandidate] = []
         seen_in_batch: set[str] = set()
+        legacy_prices = self._index_legacy_prices_by_model() if deduplicate_by_model else None
 
         for offer in offers:
-            key = offer.dedup_key
+            key = self._key_for(offer, deduplicate_by_model=deduplicate_by_model)
             if key in seen_in_batch:
                 continue
             seen_in_batch.add(key)
 
-            existing = self.items.get(key)
-            if existing is None:
+            prev = self._previous_notified_price(
+                offer,
+                deduplicate_by_model=deduplicate_by_model,
+                legacy_prices_by_model=legacy_prices,
+            )
+            if prev is None:
                 candidates.append(AlertCandidate(offer=offer, reason="new"))
                 continue
 
-            prev = existing.last_notified_price_clp
             if prev > 0 and offer.price_clp < prev:
                 drop_pct = ((prev - offer.price_clp) / prev) * 100.0
                 if drop_pct + 1e-9 >= min_price_drop_pct:
@@ -92,10 +127,16 @@ class StateStore:
 
         return candidates
 
-    def record_notified(self, offer: Offer, *, now: datetime | None = None) -> None:
+    def record_notified(
+        self,
+        offer: Offer,
+        *,
+        now: datetime | None = None,
+        deduplicate_by_model: bool = False,
+    ) -> None:
         """Record an offer as notified (or initialized) and mark state dirty."""
         timestamp = now or datetime.now(UTC)
-        key = offer.dedup_key
+        key = self._key_for(offer, deduplicate_by_model=deduplicate_by_model)
         existing = self.items.get(key)
         lowest = (
             min(existing.lowest_seen_price_clp, offer.price_clp)
@@ -122,13 +163,15 @@ class StateStore:
         *,
         now: datetime | None = None,
         refresh_interval_hours: int = 24,
+        deduplicate_by_model: bool = False,
     ) -> int:
         """Refresh last_seen_at/lowest_seen_price_clp on active offers to prevent pruning."""
         timestamp = now or datetime.now(UTC)
         refresh_delta = timedelta(hours=refresh_interval_hours)
         touched = 0
         for offer in offers:
-            existing = self.items.get(offer.dedup_key)
+            key = self._key_for(offer, deduplicate_by_model=deduplicate_by_model)
+            existing = self.items.get(key)
             if existing is None:
                 continue
             price_lowered = offer.price_clp < existing.lowest_seen_price_clp
@@ -143,7 +186,7 @@ class StateStore:
                         "last_seen_at": timestamp,
                     }
                 )
-                self.items[offer.dedup_key] = updated
+                self.items[key] = updated
                 if price_lowered or needs_refresh:
                     self.dirty = True
                 touched += 1

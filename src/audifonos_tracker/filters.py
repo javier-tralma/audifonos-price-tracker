@@ -68,7 +68,18 @@ def _rank_key(offer: Offer) -> tuple[int, float, int]:
 
 
 def filter_and_rank_offers(offers: Iterable[Offer], config: MonitorConfig) -> list[Offer]:
-    """Filter offers by declarative config and rank strongest opportunities first."""
+    """Filter offers by declarative config, optionally keep 1 cheapest per model, and rank."""
     matched = [offer for offer in offers if offer_matches_config(offer, config)]
+    if config.deduplicate_by_model:
+        best_per_model: dict[str, Offer] = {}
+        for offer in matched:
+            key = offer.model_key
+            existing = best_per_model.get(key)
+            if existing is None or (offer.price_clp, _rank_key(offer)) < (
+                existing.price_clp,
+                _rank_key(existing),
+            ):
+                best_per_model[key] = offer
+        matched = list(best_per_model.values())
     matched.sort(key=_rank_key)
     return matched
