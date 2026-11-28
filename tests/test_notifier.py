@@ -60,6 +60,9 @@ def test_format_alert_message_escapes_html_and_includes_key_fields() -> None:
     assert "$154.990" in msg
     assert 'href="https://www.falabella.com/product?id=1&amp;ref=knasta"' in msg
 
+    speaker_msg = format_alert_message(_sample_candidate("new"), icon="🔊")
+    assert speaker_msg.startswith("🔊 <b>")
+
 
 def test_telegram_notifier_requires_env_vars(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)

@@ -23,6 +23,18 @@ def test_load_repo_config_yaml() -> None:
     assert cfg.providers.knasta.search_per_keyword is True
 
 
+def test_load_speakers_config_yaml() -> None:
+    cfg = load_config(Path("config.parlantes.yaml"))
+
+    assert 0 <= cfg.price_range.min_clp <= cfg.price_range.max_clp
+    assert cfg.include_keywords == []
+    assert cfg.providers.solotodo.category_id == 25
+    assert cfg.providers.knasta.base_query == "parlante"
+    assert cfg.state.path == "state/seen_parlantes.json"
+    assert cfg.notifications.icon == "🔊"
+    assert cfg.deduplicate_by_model is True
+
+
 def test_load_config_allows_empty_include_keywords(tmp_path: Path) -> None:
     cfg_file = tmp_path / "config.yaml"
     cfg_file.write_text(

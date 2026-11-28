@@ -108,7 +108,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     notifier: TelegramNotifier | None = None
     if not args.dry_run and not args.init_state:
         try:
-            notifier = TelegramNotifier.from_env()
+            notifier = TelegramNotifier.from_env(icon=config.notifications.icon)
         except NotificationError as exc:
             logger.error("%s", exc)
             return 1

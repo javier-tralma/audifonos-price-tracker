@@ -26,6 +26,7 @@ class OpportunitiesConfig(BaseModel):
 class NotificationsConfig(BaseModel):
     min_price_drop_pct: float = Field(default=5.0, ge=0.0, le=100.0)
     max_per_run: int = Field(default=15, ge=1)
+    icon: str = "🎧"
 
 
 class StateConfig(BaseModel):

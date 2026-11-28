@@ -5,12 +5,19 @@ on:
     - cron: "0 */2 * * *"
   workflow_dispatch:
     inputs:
+      category:
+        description: "Categoría a buscar (por defecto: audifonos)"
+        type: choice
+        default: audifonos
+        options:
+          - audifonos
+          - parlantes
       dry_run:
         description: "Ejecutar sin enviar a Telegram ni guardar estado"
         type: boolean
         default: false
       init_state:
-        description: "Inicializar state/seen.json sin enviar alertas"
+        description: "Inicializar archivo de estado sin enviar alertas"
         type: boolean
         default: false
 
@@ -29,6 +36,8 @@ jobs:
     outputs:
       exit_code: ${{ steps.monitor.outputs.exit_code }}
       state_changed: ${{ steps.monitor.outputs.state_changed }}
+      state_path: ${{ steps.monitor.outputs.state_path }}
+      category: ${{ steps.monitor.outputs.category }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -46,15 +55,28 @@ jobs:
       - name: Install dependencies
         run: uv sync --frozen --no-dev
 
-      - name: Run headphone price monitor
+      - name: Run price monitor
         id: monitor
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INPUT_CATEGORY: ${{ inputs.category || 'audifonos' }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
           INPUT_INIT_STATE: ${{ inputs.init_state }}
         run: |
-          ARGS=("--config" "config.yaml")
+          case "$INPUT_CATEGORY" in
+            parlantes)
+              CONFIG_FILE="config.parlantes.yaml"
+              STATE_PATH="state/seen_parlantes.json"
+              ;;
+            *)
+              INPUT_CATEGORY="audifonos"
+              CONFIG_FILE="config.yaml"
+              STATE_PATH="state/seen.json"
+              ;;
+          esac
+
+          ARGS=("--config" "$CONFIG_FILE")
           if [ "$INPUT_DRY_RUN" = "true" ]; then
             ARGS+=("--dry-run")
           elif [ "$INPUT_INIT_STATE" = "true" ]; then
@@ -67,9 +89,11 @@ jobs:
           set -e
 
           echo "exit_code=$EXIT_CODE" >> "$GITHUB_OUTPUT"
+          echo "state_path=$STATE_PATH" >> "$GITHUB_OUTPUT"
+          echo "category=$INPUT_CATEGORY" >> "$GITHUB_OUTPUT"
 
           if [ "$INPUT_DRY_RUN" != "true" ] && { [ "$EXIT_CODE" -eq 0 ] || [ "$EXIT_CODE" -eq 2 ]; }; then
-            if ! git diff --quiet -- state/seen.json || [ -n "$(git ls-files --others --exclude-standard state/seen.json)" ]; then
+            if ! git diff --quiet -- "$STATE_PATH" || [ -n "$(git ls-files --others --exclude-standard "$STATE_PATH")" ]; then
               echo "state_changed=true" >> "$GITHUB_OUTPUT"
             else
               echo "state_changed=false" >> "$GITHUB_OUTPUT"
@@ -79,17 +103,17 @@ jobs:
           fi
 
           if [ "$EXIT_CODE" -eq 2 ]; then
-            echo "::warning::Monitor finalizó con fallo parcial en un proveedor (revisar logs; se persistirá el estado del proveedor exitoso)."
+            echo "::warning::Monitor ($INPUT_CATEGORY) finalizó con fallo parcial en un proveedor (se persistirá el estado del proveedor exitoso)."
           elif [ "$EXIT_CODE" -ne 0 ]; then
-            echo "::error::Monitor falló completamente (exit_code=$EXIT_CODE)."
+            echo "::error::Monitor ($INPUT_CATEGORY) falló completamente (exit_code=$EXIT_CODE)."
           fi
 
-      - name: Upload updated state/seen.json
+      - name: Upload updated state file
         if: ${{ steps.monitor.outputs.state_changed == 'true' }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: seen-state
-          path: state/seen.json
+          path: ${{ steps.monitor.outputs.state_path }}
           retention-days: 1
 
       - name: Fail job on fatal monitor error
@@ -111,22 +135,33 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Download updated state/seen.json
+      - name: Download updated state file
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: seen-state
           path: state
 
-      - name: Commit and push state/seen.json
+      - name: Commit and push updated state
+        env:
+          STATE_PATH: ${{ needs.monitor.outputs.state_path }}
+          CATEGORY: ${{ needs.monitor.outputs.category }}
         run: |
-          if git diff --quiet -- state/seen.json && [ -z "$(git ls-files --others --exclude-standard state/seen.json)" ]; then
-            echo "No changes in state/seen.json; skipping commit."
+          case "$STATE_PATH" in
+            state/seen.json|state/seen_parlantes.json) ;;
+            *)
+              echo "::error::Unexpected state path: $STATE_PATH"
+              exit 1
+              ;;
+          esac
+
+          if git diff --quiet -- "$STATE_PATH" && [ -z "$(git ls-files --others --exclude-standard "$STATE_PATH")" ]; then
+            echo "No changes in $STATE_PATH; skipping commit."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/seen.json
-          git commit -m "chore(state): update seen headphone offers [skip ci]"
+          git add "$STATE_PATH"
+          git commit -m "chore(state): update seen ${CATEGORY} offers [skip ci]"
           git pull --rebase
           git push

@@ -1,0 +1,74 @@
+price_range:
+  min_clp: 20000
+  max_clp: 150000
+
+# Vacío para buscar parlantes de TODAS las marcas disponibles
+include_keywords: []
+
+exclude_keywords:
+  - funda
+  - estuche
+  - carcasa
+  - soporte
+  - tripode
+  - atril
+  - pedestal
+  - cable auxiliar
+  - cable usb
+  - cable de poder
+  - cable adaptador
+  - adaptador
+  - cargador
+  - bateria
+  - repuesto
+  - protector
+  - microfono
+  - tornamesa
+  - combo
+  - televisor
+  - smart tv
+  - led tv
+  - audifono
+  - coaxial
+  - componente auto
+  - de techo
+  - parlante para auto
+  - parlantes para auto
+
+exclude_refurbished: true
+only_real_opportunities: true
+deduplicate_by_model: true
+
+opportunities:
+  min_discount_pct: 10.0
+  solotodo_min_discount_pct: 0.0
+
+notifications:
+  min_price_drop_pct: 5.0
+  max_per_run: 25
+  icon: "🔊"
+
+state:
+  path: state/seen_parlantes.json
+  prune_after_days: 60
+
+http:
+  connect_timeout_seconds: 10.0
+  read_timeout_seconds: 20.0
+  max_retries: 3
+  backoff_base_seconds: 1.5
+  request_delay_seconds: 0.8
+
+providers:
+  solotodo:
+    enabled: true
+    category_id: 25
+    country_id: 1
+    page_size: 20
+    max_pages: 15
+    entities_batch_size: 20
+  knasta:
+    enabled: true
+    base_query: parlante
+    search_per_keyword: false
+    max_pages: 6

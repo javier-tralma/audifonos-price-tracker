@@ -38,7 +38,7 @@ def format_clp(amount: int) -> str:
     return f"${amount:,}".replace(",", ".")
 
 
-def format_alert_message(candidate: AlertCandidate) -> str:
+def format_alert_message(candidate: AlertCandidate, *, icon: str = "🎧") -> str:
     """Render a clean Telegram HTML alert message."""
     offer = candidate.offer
     title = html.escape(offer.title)
@@ -46,6 +46,7 @@ def format_alert_message(candidate: AlertCandidate) -> str:
     provider_label = "SoloTodo" if offer.provider == "solotodo" else "Knasta"
     safe_url = validate_http_url(offer.url)
     url = html.escape(safe_url, quote=True)
+    safe_icon = html.escape(icon)
 
     badges: list[str] = []
     if offer.is_best_price:
@@ -62,7 +63,7 @@ def format_alert_message(candidate: AlertCandidate) -> str:
     price_extra = f" ({' · '.join(price_details)})" if price_details else ""
 
     lines = [
-        f"🎧 <b>{title}</b>",
+        f"{safe_icon} <b>{title}</b>",
         f"🏪 {store} ({provider_label}){badge_suffix}",
         f"💰 Oferta: <b>{format_clp(offer.price_clp)}</b>{price_extra}",
     ]
@@ -118,6 +119,7 @@ class TelegramNotifier:
         bot_token: str,
         chat_id: str,
         *,
+        icon: str = "🎧",
         timeout_seconds: float = 15.0,
         max_retries: int = 3,
         min_interval_seconds: float = 0.5,
@@ -126,6 +128,7 @@ class TelegramNotifier:
     ) -> None:
         self._bot_token = bot_token
         self._chat_id = chat_id
+        self._icon = icon
         self._max_retries = max_retries
         self._min_interval = min_interval_seconds
         self._sleep = sleep_fn
@@ -136,7 +139,7 @@ class TelegramNotifier:
         )
 
     @classmethod
-    def from_env(cls) -> TelegramNotifier:
+    def from_env(cls, *, icon: str = "🎧") -> TelegramNotifier:
         token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
         chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
         missing = []
@@ -148,7 +151,7 @@ class TelegramNotifier:
             raise NotificationError(
                 f"Missing required Telegram environment variables: {', '.join(missing)}"
             )
-        return cls(bot_token=token, chat_id=chat_id)
+        return cls(bot_token=token, chat_id=chat_id, icon=icon)
 
     def close(self) -> None:
         self._client.close()
@@ -172,7 +175,7 @@ class TelegramNotifier:
         url = f"{TELEGRAM_API_BASE}/bot{self._bot_token}/sendMessage"
         payload = {
             "chat_id": self._chat_id,
-            "text": format_alert_message(candidate),
+            "text": format_alert_message(candidate, icon=self._icon),
             "parse_mode": "HTML",
             "disable_web_page_preview": True,
         }

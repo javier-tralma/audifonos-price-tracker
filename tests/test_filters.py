@@ -345,3 +345,11 @@ def test_canonical_model_key_collapses_retail_color_codes_and_product_lines() ->
     assert canonical_model_key("Huawei FreeBuds SE 2") != canonical_model_key(
         "Huawei FreeBuds SE 3"
     )
+
+    # Speaker variants across SoloTodo & Knasta collapse to same model
+    assert canonical_model_key("JBL Charge 6 Negro (JBLCHARGE6BLKAM)", "JBL") == (
+        canonical_model_key("Parlante Bluetooth Charge 6 Azul", "Jbl")
+    )
+    assert canonical_model_key("Harman Kardon Onyx Studio 9 (Negro)", "Harman Kardon") == (
+        canonical_model_key("Parlante Portátil Onyx Studio 9 Negro", "Harman Kardon")
+    )
