@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:50:38.661501Z",
+  "updated_at": "2026-12-01T06:24:01.319018Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -410,6 +410,18 @@
       "last_seen_at": "2026-11-29T12:54:35.501045Z",
       "url": "https://www.ebest.cl/audifonos-gamer-sony-inzone-e9.html"
     },
+    "model:float run sony": {
+      "provider": "solotodo",
+      "product_id": "211368",
+      "store_id": "8510",
+      "store_name": "Ripley Marketplace",
+      "title": "Sony Float Run (WI-OE610BQ)",
+      "last_notified_price_clp": 85990,
+      "lowest_seen_price_clp": 85990,
+      "last_notified_at": "2026-12-01T06:24:01.318316Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
+      "url": "https://simple.ripley.cl/MPM10000239979"
+    },
     "model:freebuds huawei neo": {
       "provider": "solotodo",
       "product_id": "408254",
@@ -419,7 +431,7 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 79990,
       "last_notified_at": "2026-11-28T23:32:21.115115Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://consumer.huawei.com/cl/offer/audio/freebuds-neo-buy/"
     },
     "model:honor huawei reloj x8i y80": {
@@ -443,7 +455,7 @@
       "last_notified_price_clp": 59990,
       "lowest_seen_price_clp": 59990,
       "last_notified_at": "2026-11-28T23:32:20.617807Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://consumer.huawei.com/cl/offer/audio/freebuds-6i-buy/"
     },
     "model:huawei freebuds se 2": {
@@ -455,7 +467,7 @@
       "last_notified_price_clp": 21990,
       "lowest_seen_price_clp": 21990,
       "last_notified_at": "2026-11-29T00:20:15.462692Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://www.paris.cl/audifonos-bluetooth-freebuds-se-2-blanco-363366999.html"
     },
     "model:huawei freebuds se 4": {
@@ -467,7 +479,7 @@
       "last_notified_price_clp": 40490,
       "lowest_seen_price_clp": 40490,
       "last_notified_at": "2026-11-29T00:20:21.472168Z",
-      "last_seen_at": "2026-11-29T12:54:35.501045Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://www.falabella.com/falabella-cl/product/147409753/audifonos-inalambricos-huawei-freebuds-se-4-bluetooth-54-negro/160628253"
     },
     "model:huawei freebuds se 5": {
@@ -491,7 +503,7 @@
       "last_notified_price_clp": 95490,
       "lowest_seen_price_clp": 95490,
       "last_notified_at": "2026-11-30T03:06:26.887465Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://simple.ripley.cl/MPM10003764441"
     },
     "model:neo redmi xiaomi": {
@@ -551,7 +563,7 @@
       "last_notified_price_clp": 84990,
       "lowest_seen_price_clp": 84990,
       "last_notified_at": "2026-11-30T14:50:38.660929Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://vantek.cl/collections/buds/products/aud-fonos-inal-mbricos-xiaomi-buds-3t-pro-b"
     },
     "model:samsung galaxy buds 4": {
@@ -575,7 +587,7 @@
       "last_notified_price_clp": 39990,
       "lowest_seen_price_clp": 39990,
       "last_notified_at": "2026-11-28T23:32:18.116887Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://vantek.cl/collections/buds/products/aud-fonos-inal-mbricos-redmi-buds-5-sky-blue"
     },
     "model:samsung galaxy buds 5 pro": {
@@ -587,7 +599,7 @@
       "last_notified_price_clp": 49990,
       "lowest_seen_price_clp": 49990,
       "last_notified_at": "2026-11-28T23:32:18.622389Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://vantek.cl/collections/buds/products/aud-fonos-inal-mbricos-redmi-buds-5-pro-moonlight-white"
     },
     "model:samsung galaxy buds 6": {
@@ -599,7 +611,7 @@
       "last_notified_price_clp": 31990,
       "lowest_seen_price_clp": 31990,
       "last_notified_at": "2026-11-29T00:20:17.963143Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://www.falabella.com/falabella-cl/product/150560691/audifonos-bluetooth-redmi-airdots-2-y-reloj-inteligente-y13-negro"
     },
     "model:samsung galaxy buds 6 pro": {
@@ -611,7 +623,7 @@
       "last_notified_price_clp": 54990,
       "lowest_seen_price_clp": 54990,
       "last_notified_at": "2026-11-28T23:32:19.201722Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://vantek.cl/collections/buds/products/redmi-buds-6-pro-glacier-white"
     },
     "model:samsung galaxy buds fe": {
@@ -623,7 +635,7 @@
       "last_notified_price_clp": 34990,
       "lowest_seen_price_clp": 34990,
       "last_notified_at": "2026-11-29T00:20:14.964226Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://www.lider.cl/ip/Audifonos-Buds-Fe-Bluetooh-5-0-Compatible-con-Samsung/00045248023839?athbdg=L1300"
     },
     "model:sony mdr7506": {
@@ -671,7 +683,7 @@
       "last_notified_price_clp": 34990,
       "lowest_seen_price_clp": 34990,
       "last_notified_at": "2026-11-28T23:32:17.840444Z",
-      "last_seen_at": "2026-11-30T14:50:38.660984Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
       "url": "https://www.falabella.com/falabella-cl/product/158607922/audifonos-bluetooth-sony-wh-ch530-negro/158607923"
     },
     "model:sony whch720": {
@@ -685,6 +697,18 @@
       "last_notified_at": "2026-11-29T12:54:35.000704Z",
       "last_seen_at": "2026-11-29T12:54:35.501045Z",
       "url": "https://www.paris.cl/audifonos-inalambricos-noise-cancelling-wh-ch720-blanco-453227999.html"
+    },
+    "model:sony whch720n": {
+      "provider": "solotodo",
+      "product_id": "273242",
+      "store_id": "5177",
+      "store_name": "Progaming",
+      "title": "Sony WH-CH720N - Pink (WH-CH720N/PZUC)",
+      "last_notified_price_clp": 49990,
+      "lowest_seen_price_clp": 49990,
+      "last_notified_at": "2026-12-01T06:24:01.024793Z",
+      "last_seen_at": "2026-12-01T06:24:01.318372Z",
+      "url": "https://progaming.cl/products/audifonos-inalambricos-sony-wh-ch720n-rosado"
     },
     "model:sony whult900": {
       "provider": "knasta",
