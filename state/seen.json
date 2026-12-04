@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T06:49:11.482603Z",
+  "updated_at": "2026-12-04T16:37:22.423608Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -443,7 +443,7 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 79990,
       "last_notified_at": "2026-11-28T23:32:21.115115Z",
-      "last_seen_at": "2026-12-04T06:49:11.481805Z",
+      "last_seen_at": "2026-12-04T16:37:22.423198Z",
       "url": "https://consumer.huawei.com/cl/offer/audio/freebuds-neo-buy/"
     },
     "model:gaming h5 inzone sony": {
@@ -599,7 +599,7 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 79990,
       "last_notified_at": "2026-12-04T06:49:11.481744Z",
-      "last_seen_at": "2026-12-04T06:49:11.481805Z",
+      "last_seen_at": "2026-12-04T16:37:22.423198Z",
       "url": "https://catalogo.movistar.cl/tienda/samsung-galaxy-buds-3-white"
     },
     "model:samsung galaxy buds 4": {
@@ -683,7 +683,7 @@
       "last_notified_price_clp": 34990,
       "lowest_seen_price_clp": 34990,
       "last_notified_at": "2026-11-29T00:20:14.964226Z",
-      "last_seen_at": "2026-12-03T06:06:12.849895Z",
+      "last_seen_at": "2026-12-04T16:37:22.423198Z",
       "url": "https://www.lider.cl/ip/Audifonos-Buds-Fe-Bluetooh-5-0-Compatible-con-Samsung/00045248023839?athbdg=L1300"
     },
     "model:sony mdr7506": {
