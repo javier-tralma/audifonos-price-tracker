@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T01:08:18.849352Z",
+  "updated_at": "2026-12-08T12:45:09.427709Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -467,7 +467,7 @@
       "last_notified_price_clp": 82990,
       "lowest_seen_price_clp": 78990,
       "last_notified_at": "2026-12-02T05:20:47.731258Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://dust2.gg/products/audifonos-sony-gamer-inalambricos-inzone-h5-wh-g500-wh"
     },
     "model:h5 inzone juegos sony": {
@@ -503,7 +503,7 @@
       "last_notified_price_clp": 59990,
       "lowest_seen_price_clp": 59990,
       "last_notified_at": "2026-11-28T23:32:20.617807Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://consumer.huawei.com/cl/offer/audio/freebuds-6i-buy/"
     },
     "model:huawei freebuds se 2": {
@@ -527,7 +527,7 @@
       "last_notified_price_clp": 40490,
       "lowest_seen_price_clp": 40490,
       "last_notified_at": "2026-11-29T00:20:21.472168Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://www.falabella.com/falabella-cl/product/147409753/audifonos-inalambricos-huawei-freebuds-se-4-bluetooth-54-negro/160628253"
     },
     "model:huawei freebuds se 5": {
@@ -539,7 +539,7 @@
       "last_notified_price_clp": 49990,
       "lowest_seen_price_clp": 49990,
       "last_notified_at": "2026-11-29T00:20:21.970898Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://www.mercadolibre.cl/audifonos-huawei-freebuds-se-5-max-hasta-80h-de-bateriaip55-52db-anc-carga-rapida-blanco/p/MLC81296278"
     },
     "model:ier m500 sony": {
@@ -551,7 +551,7 @@
       "last_notified_price_clp": 95490,
       "lowest_seen_price_clp": 93990,
       "last_notified_at": "2026-11-30T03:06:26.887465Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://simple.ripley.cl/MPM10003764441"
     },
     "model:neo redmi xiaomi": {
@@ -611,7 +611,7 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 79990,
       "last_notified_at": "2026-12-04T06:49:11.481744Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://catalogo.movistar.cl/tienda/samsung-galaxy-buds-3-white"
     },
     "model:samsung galaxy buds 4": {
@@ -623,7 +623,7 @@
       "last_notified_price_clp": 31990,
       "lowest_seen_price_clp": 31990,
       "last_notified_at": "2026-11-29T00:20:18.464173Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://www.falabella.com/falabella-cl/product/150633347/audifonos-bluetooth-xiaomi-buds-4-lite-y-zl02-reloj-inteligente"
     },
     "model:samsung galaxy buds 5": {
@@ -647,7 +647,7 @@
       "last_notified_price_clp": 49990,
       "lowest_seen_price_clp": 49990,
       "last_notified_at": "2026-11-28T23:32:18.622389Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://vantek.cl/collections/buds/products/aud-fonos-inal-mbricos-redmi-buds-5-pro-moonlight-white"
     },
     "model:samsung galaxy buds 6": {
@@ -659,7 +659,7 @@
       "last_notified_price_clp": 31990,
       "lowest_seen_price_clp": 31990,
       "last_notified_at": "2026-11-29T00:20:17.963143Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://www.falabella.com/falabella-cl/product/150560691/audifonos-bluetooth-redmi-airdots-2-y-reloj-inteligente-y13-negro"
     },
     "model:samsung galaxy buds 6 pro": {
@@ -671,7 +671,7 @@
       "last_notified_price_clp": 54990,
       "lowest_seen_price_clp": 54990,
       "last_notified_at": "2026-11-28T23:32:19.201722Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://vantek.cl/collections/buds/products/redmi-buds-6-pro-glacier-white"
     },
     "model:samsung galaxy buds 8 pro": {
@@ -683,7 +683,7 @@
       "last_notified_price_clp": 59990,
       "lowest_seen_price_clp": 59990,
       "last_notified_at": "2026-12-04T06:49:11.000495Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://www.falabella.com/falabella-cl/product/152376001/redmi-buds-8-pro-cloud-white/152376002"
     },
     "model:samsung galaxy buds fe": {
@@ -695,7 +695,7 @@
       "last_notified_price_clp": 34990,
       "lowest_seen_price_clp": 34990,
       "last_notified_at": "2026-11-29T00:20:14.964226Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://www.lider.cl/ip/Audifonos-Buds-Fe-Bluetooh-5-0-Compatible-con-Samsung/00045248023839?athbdg=L1300"
     },
     "model:sony mdr7506": {
@@ -743,7 +743,7 @@
       "last_notified_price_clp": 21990,
       "lowest_seen_price_clp": 21990,
       "last_notified_at": "2026-12-03T06:06:12.849846Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://progaming.cl/products/audifonos-inalambricos-sony-wh-ch520-amarillo"
     },
     "model:sony whch530": {
@@ -755,7 +755,7 @@
       "last_notified_price_clp": 34990,
       "lowest_seen_price_clp": 33490,
       "last_notified_at": "2026-11-28T23:32:17.840444Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://www.falabella.com/falabella-cl/product/158607922/audifonos-bluetooth-sony-wh-ch530-negro/158607923"
     },
     "model:sony whch720": {
@@ -779,7 +779,7 @@
       "last_notified_price_clp": 49990,
       "lowest_seen_price_clp": 49990,
       "last_notified_at": "2026-12-01T06:24:01.024793Z",
-      "last_seen_at": "2026-12-08T01:08:18.848884Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
       "url": "https://progaming.cl/products/audifonos-inalambricos-sony-wh-ch720n-rosado"
     },
     "model:sony whult900": {
@@ -793,6 +793,18 @@
       "last_notified_at": "2026-11-29T00:20:16.548563Z",
       "last_seen_at": "2026-11-29T00:20:22.962739Z",
       "url": "https://www.falabella.com/falabella-cl/product/prod131429882/Audifono-Inalambrico-con-Cancelacion-de-Ruido-ULT-WEAR-WH-ULT900/17107580"
+    },
+    "model:sony wic100": {
+      "provider": "solotodo",
+      "product_id": "141535",
+      "store_id": "260",
+      "store_name": "Mercado Libre",
+      "title": "Sony WI-C100 - White (WI-C100/WZ UC)",
+      "last_notified_price_clp": 25990,
+      "lowest_seen_price_clp": 25990,
+      "last_notified_at": "2026-12-08T12:45:09.427192Z",
+      "last_seen_at": "2026-12-08T12:45:09.427240Z",
+      "url": "https://www.mercadolibre.cl/up/MLCU17810185?pdp_filters=official_store%3Aall"
     },
     "solotodo:11:203113": {
       "provider": "solotodo",
