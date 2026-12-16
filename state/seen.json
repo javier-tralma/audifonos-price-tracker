@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T01:50:29.191234Z",
+  "updated_at": "2026-12-16T13:06:54.854040Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -467,7 +467,7 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 79990,
       "last_notified_at": "2026-11-28T23:32:21.115115Z",
-      "last_seen_at": "2026-12-16T01:50:29.190888Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://consumer.huawei.com/cl/offer/audio/freebuds-neo-buy/"
     },
     "model:gaming h5 inzone sony": {
@@ -527,7 +527,7 @@
       "last_notified_price_clp": 21990,
       "lowest_seen_price_clp": 21126,
       "last_notified_at": "2026-11-29T00:20:15.462692Z",
-      "last_seen_at": "2026-12-15T04:24:02.397258Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://www.paris.cl/audifonos-bluetooth-freebuds-se-2-blanco-363366999.html"
     },
     "model:huawei freebuds se 4": {
@@ -551,7 +551,7 @@
       "last_notified_price_clp": 49990,
       "lowest_seen_price_clp": 49990,
       "last_notified_at": "2026-11-29T00:20:21.970898Z",
-      "last_seen_at": "2026-12-16T01:50:29.190888Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://www.mercadolibre.cl/audifonos-huawei-freebuds-se-5-max-hasta-80h-de-bateriaip55-52db-anc-carga-rapida-blanco/p/MLC81296278"
     },
     "model:ier m500 sony": {
@@ -623,7 +623,7 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 79990,
       "last_notified_at": "2026-12-04T06:49:11.481744Z",
-      "last_seen_at": "2026-12-16T01:50:29.190888Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://catalogo.movistar.cl/tienda/samsung-galaxy-buds-3-white"
     },
     "model:samsung galaxy buds 4": {
@@ -647,7 +647,7 @@
       "last_notified_price_clp": 39990,
       "lowest_seen_price_clp": 39990,
       "last_notified_at": "2026-11-28T23:32:18.116887Z",
-      "last_seen_at": "2026-12-15T04:24:02.397258Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://vantek.cl/collections/buds/products/aud-fonos-inal-mbricos-redmi-buds-5-sky-blue"
     },
     "model:samsung galaxy buds 5 pro": {
@@ -659,7 +659,7 @@
       "last_notified_price_clp": 49990,
       "lowest_seen_price_clp": 49990,
       "last_notified_at": "2026-11-28T23:32:18.622389Z",
-      "last_seen_at": "2026-12-16T01:50:29.190888Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://vantek.cl/collections/buds/products/aud-fonos-inal-mbricos-redmi-buds-5-pro-moonlight-white"
     },
     "model:samsung galaxy buds 6": {
@@ -683,7 +683,7 @@
       "last_notified_price_clp": 54990,
       "lowest_seen_price_clp": 54990,
       "last_notified_at": "2026-11-28T23:32:19.201722Z",
-      "last_seen_at": "2026-12-16T01:50:29.190888Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://vantek.cl/collections/buds/products/redmi-buds-6-pro-glacier-white"
     },
     "model:samsung galaxy buds 8 pro": {
@@ -695,7 +695,7 @@
       "last_notified_price_clp": 59990,
       "lowest_seen_price_clp": 59990,
       "last_notified_at": "2026-12-04T06:49:11.000495Z",
-      "last_seen_at": "2026-12-16T01:50:29.190888Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://www.falabella.com/falabella-cl/product/152376001/redmi-buds-8-pro-cloud-white/152376002"
     },
     "model:samsung galaxy buds fe": {
@@ -707,7 +707,7 @@
       "last_notified_price_clp": 34990,
       "lowest_seen_price_clp": 34990,
       "last_notified_at": "2026-11-29T00:20:14.964226Z",
-      "last_seen_at": "2026-12-16T01:50:29.190888Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://www.lider.cl/ip/Audifonos-Buds-Fe-Bluetooh-5-0-Compatible-con-Samsung/00045248023839?athbdg=L1300"
     },
     "model:sony mdr7506": {
@@ -755,20 +755,20 @@
       "last_notified_price_clp": 21990,
       "lowest_seen_price_clp": 21990,
       "last_notified_at": "2026-12-03T06:06:12.849846Z",
-      "last_seen_at": "2026-12-15T04:24:02.397258Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
       "url": "https://progaming.cl/products/audifonos-inalambricos-sony-wh-ch520-amarillo"
     },
     "model:sony whch530": {
       "provider": "solotodo",
-      "product_id": "412836",
-      "store_id": "8147",
-      "store_name": "Falabella Marketplace",
-      "title": "Sony WH-CH530 - Black (WH-CH530/B UC)",
-      "last_notified_price_clp": 34990,
-      "lowest_seen_price_clp": 33490,
-      "last_notified_at": "2026-11-28T23:32:17.840444Z",
-      "last_seen_at": "2026-12-15T04:24:02.397258Z",
-      "url": "https://www.falabella.com/falabella-cl/product/158607922/audifonos-bluetooth-sony-wh-ch530-negro/158607923"
+      "product_id": "412834",
+      "store_id": "260",
+      "store_name": "Mercado Libre",
+      "title": "Sony WH-CH530 - Blue (WH-CH530/L UC)",
+      "last_notified_price_clp": 32490,
+      "lowest_seen_price_clp": 32490,
+      "last_notified_at": "2026-12-16T13:06:54.404549Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
+      "url": "https://www.mercadolibre.cl/up/MLCU5456701708?pdp_filters=official_store%3Aall"
     },
     "model:sony whch720": {
       "provider": "knasta",
@@ -784,15 +784,15 @@
     },
     "model:sony whch720n": {
       "provider": "solotodo",
-      "product_id": "273242",
-      "store_id": "5177",
-      "store_name": "Progaming",
-      "title": "Sony WH-CH720N - Pink (WH-CH720N/PZUC)",
-      "last_notified_price_clp": 49990,
-      "lowest_seen_price_clp": 49990,
-      "last_notified_at": "2026-12-01T06:24:01.024793Z",
-      "last_seen_at": "2026-12-16T01:50:29.190888Z",
-      "url": "https://progaming.cl/products/audifonos-inalambricos-sony-wh-ch720n-rosado"
+      "product_id": "211136",
+      "store_id": "260",
+      "store_name": "Mercado Libre",
+      "title": "Sony WH-CH720N - Black (WH-CH720N/BZUC)",
+      "last_notified_price_clp": 47490,
+      "lowest_seen_price_clp": 47490,
+      "last_notified_at": "2026-12-16T13:06:54.853370Z",
+      "last_seen_at": "2026-12-16T13:06:54.853426Z",
+      "url": "https://www.mercadolibre.cl/p/MLC23986875?pdp_filters=official_store%3Aall"
     },
     "model:sony whult900": {
       "provider": "knasta",
