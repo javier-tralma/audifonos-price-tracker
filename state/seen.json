@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:06:54.854040Z",
+  "updated_at": "2026-12-17T02:11:48.951693Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -563,7 +563,7 @@
       "last_notified_price_clp": 95490,
       "lowest_seen_price_clp": 93990,
       "last_notified_at": "2026-11-30T03:06:26.887465Z",
-      "last_seen_at": "2026-12-15T04:24:02.397258Z",
+      "last_seen_at": "2026-12-17T02:11:48.951315Z",
       "url": "https://simple.ripley.cl/MPM10003764441"
     },
     "model:neo redmi xiaomi": {
