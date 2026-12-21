@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T09:53:11.733791Z",
+  "updated_at": "2026-12-21T03:43:26.134154Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -599,7 +599,7 @@
       "last_notified_price_clp": 95490,
       "lowest_seen_price_clp": 93990,
       "last_notified_at": "2026-11-30T03:06:26.887465Z",
-      "last_seen_at": "2026-12-20T09:53:11.733547Z",
+      "last_seen_at": "2026-12-21T03:43:26.133699Z",
       "url": "https://simple.ripley.cl/MPM10003764441"
     },
     "model:neo redmi xiaomi": {
@@ -635,7 +635,7 @@
       "last_notified_price_clp": 74990,
       "lowest_seen_price_clp": 74990,
       "last_notified_at": "2026-11-29T00:20:17.473785Z",
-      "last_seen_at": "2026-12-18T14:39:04.204490Z",
+      "last_seen_at": "2026-12-21T03:43:26.133699Z",
       "url": "https://www.falabella.com/falabella-cl/product/151211581/xiaomi-openwear-stereo-dorado-arena/151211582"
     },
     "model:openwear xiaomi": {
