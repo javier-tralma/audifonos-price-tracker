@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T18:39:58.723868Z",
+  "updated_at": "2026-12-23T08:14:47.762428Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -503,7 +503,7 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 78390,
       "last_notified_at": "2026-11-28T23:32:21.115115Z",
-      "last_seen_at": "2026-12-22T18:39:58.723468Z",
+      "last_seen_at": "2026-12-23T08:14:47.762111Z",
       "url": "https://consumer.huawei.com/cl/offer/audio/freebuds-neo-buy/"
     },
     "model:gaming h5 inzone sony": {
@@ -551,7 +551,7 @@
       "last_notified_price_clp": 59990,
       "lowest_seen_price_clp": 59990,
       "last_notified_at": "2026-11-28T23:32:20.617807Z",
-      "last_seen_at": "2026-12-22T18:39:58.723468Z",
+      "last_seen_at": "2026-12-23T08:14:47.762111Z",
       "url": "https://consumer.huawei.com/cl/offer/audio/freebuds-6i-buy/"
     },
     "model:huawei freebuds se 2": {
@@ -719,7 +719,7 @@
       "last_notified_price_clp": 54990,
       "lowest_seen_price_clp": 54990,
       "last_notified_at": "2026-11-28T23:32:19.201722Z",
-      "last_seen_at": "2026-12-21T20:43:22.120772Z",
+      "last_seen_at": "2026-12-23T08:14:47.762111Z",
       "url": "https://vantek.cl/collections/buds/products/redmi-buds-6-pro-glacier-white"
     },
     "model:samsung galaxy buds 8 pro": {
@@ -743,7 +743,7 @@
       "last_notified_price_clp": 24990,
       "lowest_seen_price_clp": 24990,
       "last_notified_at": "2026-12-17T17:34:40.193436Z",
-      "last_seen_at": "2026-12-22T18:39:58.723468Z",
+      "last_seen_at": "2026-12-23T08:14:47.762111Z",
       "url": "https://www.lider.cl/ip/Audifonos-Buds-Fe-Bluetooh-5-0-Compatible-con-Samsung/00045248023839?athbdg=L1300"
     },
     "model:sony mdr7506": {
@@ -839,7 +839,7 @@
       "last_notified_price_clp": 68990,
       "lowest_seen_price_clp": 68990,
       "last_notified_at": "2026-12-18T07:41:23.042412Z",
-      "last_seen_at": "2026-12-22T18:39:58.723468Z",
+      "last_seen_at": "2026-12-23T08:14:47.762111Z",
       "url": "https://www.mercadolibre.cl/up/MLCU5581834153?pdp_filters=official_store%3Aall"
     },
     "model:sony whult900": {
