@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T04:39:41.931273Z",
+  "updated_at": "2026-12-24T19:45:37.332468Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -597,9 +597,9 @@
       "store_name": "Ripley Marketplace",
       "title": "Sony IER-M500 - Blanco (IER-M500 UC)",
       "last_notified_price_clp": 95490,
-      "lowest_seen_price_clp": 93990,
+      "lowest_seen_price_clp": 91990,
       "last_notified_at": "2026-11-30T03:06:26.887465Z",
-      "last_seen_at": "2026-12-24T04:39:41.930704Z",
+      "last_seen_at": "2026-12-24T19:45:37.332110Z",
       "url": "https://simple.ripley.cl/MPM10003764441"
     },
     "model:neo redmi xiaomi": {
