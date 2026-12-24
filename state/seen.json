@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T19:45:37.332468Z",
+  "updated_at": "2026-12-24T23:52:53.706126Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -503,7 +503,7 @@
       "last_notified_price_clp": 79990,
       "lowest_seen_price_clp": 78390,
       "last_notified_at": "2026-11-28T23:32:21.115115Z",
-      "last_seen_at": "2026-12-24T04:39:41.930704Z",
+      "last_seen_at": "2026-12-24T23:52:53.705876Z",
       "url": "https://consumer.huawei.com/cl/offer/audio/freebuds-neo-buy/"
     },
     "model:gaming h5 inzone sony": {
@@ -551,7 +551,7 @@
       "last_notified_price_clp": 59990,
       "lowest_seen_price_clp": 59990,
       "last_notified_at": "2026-11-28T23:32:20.617807Z",
-      "last_seen_at": "2026-12-24T04:39:41.930704Z",
+      "last_seen_at": "2026-12-24T23:52:53.705876Z",
       "url": "https://consumer.huawei.com/cl/offer/audio/freebuds-6i-buy/"
     },
     "model:huawei freebuds se 2": {
@@ -587,7 +587,7 @@
       "last_notified_price_clp": 49990,
       "lowest_seen_price_clp": 49990,
       "last_notified_at": "2026-11-29T00:20:21.970898Z",
-      "last_seen_at": "2026-12-19T07:22:27.428000Z",
+      "last_seen_at": "2026-12-24T23:52:53.705876Z",
       "url": "https://www.mercadolibre.cl/audifonos-huawei-freebuds-se-5-max-hasta-80h-de-bateriaip55-52db-anc-carga-rapida-blanco/p/MLC81296278"
     },
     "model:ier m500 sony": {
@@ -599,7 +599,7 @@
       "last_notified_price_clp": 95490,
       "lowest_seen_price_clp": 91990,
       "last_notified_at": "2026-11-30T03:06:26.887465Z",
-      "last_seen_at": "2026-12-24T19:45:37.332110Z",
+      "last_seen_at": "2026-12-24T23:52:53.705876Z",
       "url": "https://simple.ripley.cl/MPM10003764441"
     },
     "model:neo redmi xiaomi": {
@@ -719,7 +719,7 @@
       "last_notified_price_clp": 54990,
       "lowest_seen_price_clp": 54990,
       "last_notified_at": "2026-11-28T23:32:19.201722Z",
-      "last_seen_at": "2026-12-24T04:39:41.930704Z",
+      "last_seen_at": "2026-12-24T23:52:53.705876Z",
       "url": "https://vantek.cl/collections/buds/products/redmi-buds-6-pro-glacier-white"
     },
     "model:samsung galaxy buds 8 pro": {
@@ -743,7 +743,7 @@
       "last_notified_price_clp": 24990,
       "lowest_seen_price_clp": 24990,
       "last_notified_at": "2026-12-17T17:34:40.193436Z",
-      "last_seen_at": "2026-12-24T04:39:41.930704Z",
+      "last_seen_at": "2026-12-24T23:52:53.705876Z",
       "url": "https://www.lider.cl/ip/Audifonos-Buds-Fe-Bluetooh-5-0-Compatible-con-Samsung/00045248023839?athbdg=L1300"
     },
     "model:sony mdr7506": {
