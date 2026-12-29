@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T04:07:04.785878Z",
+  "updated_at": "2026-12-29T14:27:07.715062Z",
   "items": {
     "knasta:abc:26918561": {
       "provider": "knasta",
@@ -419,7 +419,7 @@
       "last_notified_price_clp": 89990,
       "lowest_seen_price_clp": 89990,
       "last_notified_at": "2026-12-29T04:07:04.785300Z",
-      "last_seen_at": "2026-12-29T04:07:04.785336Z",
+      "last_seen_at": "2026-12-29T14:27:07.714718Z",
       "url": "https://catalogo.movistar.cl/tienda/apple-airpods-4"
     },
     "model:c510 sony": {
@@ -491,7 +491,7 @@
       "last_notified_price_clp": 85990,
       "lowest_seen_price_clp": 85990,
       "last_notified_at": "2026-12-01T06:24:01.318316Z",
-      "last_seen_at": "2026-12-29T04:07:04.785336Z",
+      "last_seen_at": "2026-12-29T14:27:07.714718Z",
       "url": "https://simple.ripley.cl/MPM10000239979"
     },
     "model:freebuds huawei neo": {
@@ -743,7 +743,7 @@
       "last_notified_price_clp": 24990,
       "lowest_seen_price_clp": 24990,
       "last_notified_at": "2026-12-17T17:34:40.193436Z",
-      "last_seen_at": "2026-12-28T09:16:02.401572Z",
+      "last_seen_at": "2026-12-29T14:27:07.714718Z",
       "url": "https://www.lider.cl/ip/Audifonos-Buds-Fe-Bluetooh-5-0-Compatible-con-Samsung/00045248023839?athbdg=L1300"
     },
     "model:sony mdr7506": {
